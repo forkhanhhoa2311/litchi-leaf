@@ -1,0 +1,81 @@
+{
+  "clean_split_path": "data/splits/split_clean.csv",
+  "random_seed": 42,
+  "phash_threshold": 2,
+  "dhash_confirm_threshold": 4,
+  "exact_sha256_duplicates_dropped": 336,
+  "total_clean_images": 8664,
+  "split_counts": {
+    "train": 6178,
+    "val": 1314,
+    "test": 1172
+  },
+  "per_class": {
+    "Black Spot": {
+      "unique_images": 1444,
+      "original_source_ids": 56,
+      "clean_groups_total": 28,
+      "train_groups": 20,
+      "val_groups": 4,
+      "test_groups": 4,
+      "train_images": 1028,
+      "val_images": 208,
+      "test_images": 208
+    },
+    "Healthy Leaf": {
+      "unique_images": 1444,
+      "original_source_ids": 56,
+      "clean_groups_total": 18,
+      "train_groups": 12,
+      "val_groups": 3,
+      "test_groups": 3,
+      "train_images": 1106,
+      "val_images": 234,
+      "test_images": 104
+    },
+    "Insect Chewing Damage": {
+      "unique_images": 1444,
+      "original_source_ids": 56,
+      "clean_groups_total": 18,
+      "train_groups": 12,
+      "val_groups": 3,
+      "test_groups": 3,
+      "train_images": 1040,
+      "val_images": 274,
+      "test_images": 130
+    },
+    "Leaf Blight Disease": {
+      "unique_images": 1444,
+      "original_source_ids": 56,
+      "clean_groups_total": 31,
+      "train_groups": 21,
+      "val_groups": 5,
+      "test_groups": 5,
+      "train_images": 1066,
+      "val_images": 156,
+      "test_images": 222
+    },
+    "Red Rust Disease": {
+      "unique_images": 1444,
+      "original_source_ids": 56,
+      "clean_groups_total": 27,
+      "train_groups": 19,
+      "val_groups": 4,
+      "test_groups": 4,
+      "train_images": 898,
+      "val_images": 234,
+      "test_images": 312
+    },
+    "Yellow Mosaic Virus": {
+      "unique_images": 1444,
+      "original_source_ids": 56,
+      "clean_groups_total": 56,
+      "train_groups": 40,
+      "val_groups": 8,
+      "test_groups": 8,
+      "train_images": 1040,
+      "val_images": 208,
+      "test_images": 196
+    }
+  }
+}

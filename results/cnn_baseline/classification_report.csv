@@ -1,0 +1,9 @@
+﻿class_or_avg,precision,recall,f1_score,support
+Black Spot,0.995215,1.0,0.997602,208
+Healthy Leaf,1.0,1.0,1.0,104
+Insect Chewing Damage,1.0,0.992308,0.996139,130
+Leaf Blight Disease,0.995516,1.0,0.997753,222
+Red Rust Disease,1.0,1.0,1.0,312
+Yellow Mosaic Virus,1.0,0.994898,0.997442,196
+macro avg,0.998455,0.997868,0.998156,1172
+weighted avg,0.998301,0.998294,0.998293,1172

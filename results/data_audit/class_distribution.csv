@@ -1,0 +1,7 @@
+﻿label,label_vi,total_files,in_split_csv,excluded_from_split,train,val,test,train_groups,val_groups,test_groups
+Black Spot,Đốm đen,1500,1444,56,1028,208,208,40,8,8
+Healthy Leaf,Lá khỏe,1500,1444,56,1028,208,208,40,8,8
+Insect Chewing Damage,Lá bị côn trùng cắn,1500,1444,56,1028,208,208,40,8,8
+Leaf Blight Disease,Bệnh cháy lá,1500,1444,56,1028,208,208,40,8,8
+Red Rust Disease,Bệnh rỉ sắt đỏ,1500,1444,56,1028,208,208,40,8,8
+Yellow Mosaic Virus,Bệnh khảm vàng,1500,1444,56,1028,208,208,40,8,8

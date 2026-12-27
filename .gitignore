@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Litchi AI Project
+.venv/
+.gradio/
+__pycache__/
+.ipynb_checkpoints/
+.env
+data/source/
+checkpoints/
+results/data_audit/suspicious_cross_split_pairs.csv
+*.pth
+*.pt
+*.zip
+# Additional project exclusions
+.env.*
+!.env.example
+*.ckpt
+*.safetensors
+secrets.toml

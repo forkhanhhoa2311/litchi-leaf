@@ -1,0 +1,673 @@
+﻿sha256,dup_group_size,path,label,split,group_id
+c41f6f2537a0ea6e746159a6ae9545af9d3b502d1a76d7ce602ad86b3f69e97f,2,Black Spot/flipped_horizontal_1.jpg,Black Spot,train,Black Spot::1
+c41f6f2537a0ea6e746159a6ae9545af9d3b502d1a76d7ce602ad86b3f69e97f,2,Black Spot/mirrored_1.jpg,Black Spot,train,Black Spot::1
+4d22871400a39c6879e7a55a1759a19fcad6f9ec78d932f9fb09dd56060b0bc0,2,Black Spot/flipped_horizontal_1000.jpg,Black Spot,val,Black Spot::1000
+4d22871400a39c6879e7a55a1759a19fcad6f9ec78d932f9fb09dd56060b0bc0,2,Black Spot/mirrored_1000.jpg,Black Spot,val,Black Spot::1000
+4b6f1ad98c8171d4400bedc8a81b03fe3126d1d05bdb643372335f44f2350159,2,Black Spot/flipped_horizontal_1027.jpg,Black Spot,train,Black Spot::1027
+4b6f1ad98c8171d4400bedc8a81b03fe3126d1d05bdb643372335f44f2350159,2,Black Spot/mirrored_1027.jpg,Black Spot,train,Black Spot::1027
+16c4c73db4bf024898ee2ea18d61ab14c212fb22bb1a51a4e1dd7feee45a5e31,2,Black Spot/flipped_horizontal_1054.jpg,Black Spot,train,Black Spot::1054
+16c4c73db4bf024898ee2ea18d61ab14c212fb22bb1a51a4e1dd7feee45a5e31,2,Black Spot/mirrored_1054.jpg,Black Spot,train,Black Spot::1054
+66c779a9c46b0604f5a1c5f3ec3ab095e512845a7ab4a34f851c3102dd6b8a76,2,Black Spot/flipped_horizontal_1081.jpg,Black Spot,test,Black Spot::1081
+66c779a9c46b0604f5a1c5f3ec3ab095e512845a7ab4a34f851c3102dd6b8a76,2,Black Spot/mirrored_1081.jpg,Black Spot,test,Black Spot::1081
+012212aba265c794f5bcb06c386960d045e1f86cc07bcf239e149afacc5be3c8,2,Black Spot/flipped_horizontal_109.jpg,Black Spot,train,Black Spot::109
+012212aba265c794f5bcb06c386960d045e1f86cc07bcf239e149afacc5be3c8,2,Black Spot/mirrored_109.jpg,Black Spot,train,Black Spot::109
+fa62b5bb9cf3cb941fbc09eaf254f4660eb749ae66f5d3025d52b98c06ed48c9,2,Black Spot/flipped_horizontal_1108.jpg,Black Spot,train,Black Spot::1108
+fa62b5bb9cf3cb941fbc09eaf254f4660eb749ae66f5d3025d52b98c06ed48c9,2,Black Spot/mirrored_1108.jpg,Black Spot,train,Black Spot::1108
+a7f1489a1cf77314619dac78e8e6270e375ac7d318bc18e64b64281f6ded6e41,2,Black Spot/flipped_horizontal_1135.jpg,Black Spot,train,Black Spot::1135
+a7f1489a1cf77314619dac78e8e6270e375ac7d318bc18e64b64281f6ded6e41,2,Black Spot/mirrored_1135.jpg,Black Spot,train,Black Spot::1135
+b4683a47fc8a8a4c88e1c08bba96bced886b261abf85b9a0be34591a472a8864,2,Black Spot/flipped_horizontal_1162.jpg,Black Spot,val,Black Spot::1162
+b4683a47fc8a8a4c88e1c08bba96bced886b261abf85b9a0be34591a472a8864,2,Black Spot/mirrored_1162.jpg,Black Spot,val,Black Spot::1162
+d3feec9d675d69770ee6f75254328e6207f41587a36a062c9b2a780a3848018c,2,Black Spot/flipped_horizontal_1189.jpg,Black Spot,train,Black Spot::1189
+d3feec9d675d69770ee6f75254328e6207f41587a36a062c9b2a780a3848018c,2,Black Spot/mirrored_1189.jpg,Black Spot,train,Black Spot::1189
+6bf0ce05e291a972b93a43456742785236f1e0c6b8ff515bdf5f88bde58de8ea,2,Black Spot/flipped_horizontal_1216.jpg,Black Spot,train,Black Spot::1216
+6bf0ce05e291a972b93a43456742785236f1e0c6b8ff515bdf5f88bde58de8ea,2,Black Spot/mirrored_1216.jpg,Black Spot,train,Black Spot::1216
+674631778fb60fae23953ac6d86e2bf24463e6388e4425e0760145333530574d,2,Black Spot/flipped_horizontal_1243.jpg,Black Spot,train,Black Spot::1243
+674631778fb60fae23953ac6d86e2bf24463e6388e4425e0760145333530574d,2,Black Spot/mirrored_1243.jpg,Black Spot,train,Black Spot::1243
+9aa17fe52455c0968f330a33b2f0e0877f59751d05e6a86ef7eec0a2f9a254fa,2,Black Spot/flipped_horizontal_1270.jpg,Black Spot,test,Black Spot::1270
+9aa17fe52455c0968f330a33b2f0e0877f59751d05e6a86ef7eec0a2f9a254fa,2,Black Spot/mirrored_1270.jpg,Black Spot,test,Black Spot::1270
+54445212c6dc8098ed02a3ea9f6b438c2ff8ee75faa75d1097266897c14e1d00,2,Black Spot/flipped_horizontal_1297.jpg,Black Spot,train,Black Spot::1297
+54445212c6dc8098ed02a3ea9f6b438c2ff8ee75faa75d1097266897c14e1d00,2,Black Spot/mirrored_1297.jpg,Black Spot,train,Black Spot::1297
+9eb953919a1f0a751d1caea363c7bf60edb9dd43b2ddbf7dee4279ff0b9969ba,2,Black Spot/flipped_horizontal_1324.jpg,Black Spot,train,Black Spot::1324
+9eb953919a1f0a751d1caea363c7bf60edb9dd43b2ddbf7dee4279ff0b9969ba,2,Black Spot/mirrored_1324.jpg,Black Spot,train,Black Spot::1324
+01e8c5453790afe8a8b6e33cbb1c9a496c10f1d5f9459233c940b49a79b6d106,2,Black Spot/flipped_horizontal_1351.jpg,Black Spot,train,Black Spot::1351
+01e8c5453790afe8a8b6e33cbb1c9a496c10f1d5f9459233c940b49a79b6d106,2,Black Spot/mirrored_1351.jpg,Black Spot,train,Black Spot::1351
+cee035c8a8397169adb936372c383d31b171b5d1c1e7737bac3f9a172b6c9496,2,Black Spot/flipped_horizontal_136.jpg,Black Spot,val,Black Spot::136
+cee035c8a8397169adb936372c383d31b171b5d1c1e7737bac3f9a172b6c9496,2,Black Spot/mirrored_136.jpg,Black Spot,val,Black Spot::136
+a7846ca2d7a4da1f60d22700578403018a5c071804e847ef8ab11bf8bf0c3426,2,Black Spot/flipped_horizontal_1378.jpg,Black Spot,train,Black Spot::1378
+a7846ca2d7a4da1f60d22700578403018a5c071804e847ef8ab11bf8bf0c3426,2,Black Spot/mirrored_1378.jpg,Black Spot,train,Black Spot::1378
+9812eb511fc4500de3432ed0a3826ddd154b7e641a93050f0bf1a852385d53f2,2,Black Spot/flipped_horizontal_1405.jpg,Black Spot,val,Black Spot::1405
+9812eb511fc4500de3432ed0a3826ddd154b7e641a93050f0bf1a852385d53f2,2,Black Spot/mirrored_1405.jpg,Black Spot,val,Black Spot::1405
+ca38a178b2c3c655a15b9a5ebba726dd9c855c67050005bc2ff52b528a7130fe,2,Black Spot/flipped_horizontal_1432.jpg,Black Spot,train,Black Spot::1432
+ca38a178b2c3c655a15b9a5ebba726dd9c855c67050005bc2ff52b528a7130fe,2,Black Spot/mirrored_1432.jpg,Black Spot,train,Black Spot::1432
+4d7a6f88752103ef31964a21e521402f554e86d21dcb3fdba0f97005f1747663,2,Black Spot/flipped_horizontal_1459.jpg,Black Spot,train,Black Spot::1459
+4d7a6f88752103ef31964a21e521402f554e86d21dcb3fdba0f97005f1747663,2,Black Spot/mirrored_1459.jpg,Black Spot,train,Black Spot::1459
+5c34793628af70f8decaaa1b7dbbe142df702790ac4c8237218e7d35123bfec7,2,Black Spot/flipped_horizontal_1486.jpg,Black Spot,train,Black Spot::1486
+5c34793628af70f8decaaa1b7dbbe142df702790ac4c8237218e7d35123bfec7,2,Black Spot/mirrored_1486.jpg,Black Spot,train,Black Spot::1486
+bc0dee04494097fdc9f8335475428d5ccbf8076ba8c54317531e0c39a8c8719b,2,Black Spot/flipped_horizontal_163.jpg,Black Spot,val,Black Spot::163
+bc0dee04494097fdc9f8335475428d5ccbf8076ba8c54317531e0c39a8c8719b,2,Black Spot/mirrored_163.jpg,Black Spot,val,Black Spot::163
+03d8978cdf04e02b7cbcca320e25c1c8cb4ed8cb6adc45f47168eff44b54febb,2,Black Spot/flipped_horizontal_190.jpg,Black Spot,test,Black Spot::190
+03d8978cdf04e02b7cbcca320e25c1c8cb4ed8cb6adc45f47168eff44b54febb,2,Black Spot/mirrored_190.jpg,Black Spot,test,Black Spot::190
+8aa6c925bec896ef13525e8efea49f06bbfa50b7cd93ddef3d286fa7e668912e,2,Black Spot/flipped_horizontal_217.jpg,Black Spot,test,Black Spot::217
+8aa6c925bec896ef13525e8efea49f06bbfa50b7cd93ddef3d286fa7e668912e,2,Black Spot/mirrored_217.jpg,Black Spot,test,Black Spot::217
+0ee824135709376961ec22017dc9d135f220b6ef759167be543099ed8822ee2a,2,Black Spot/flipped_horizontal_244.jpg,Black Spot,train,Black Spot::244
+0ee824135709376961ec22017dc9d135f220b6ef759167be543099ed8822ee2a,2,Black Spot/mirrored_244.jpg,Black Spot,train,Black Spot::244
+995574bd586e19a90dbd97f8902738699ef27f7c94fa045b47cae95e0dd388be,2,Black Spot/flipped_horizontal_271.jpg,Black Spot,train,Black Spot::271
+995574bd586e19a90dbd97f8902738699ef27f7c94fa045b47cae95e0dd388be,2,Black Spot/mirrored_271.jpg,Black Spot,train,Black Spot::271
+1b2decce517e7b63740bbacc955f96276df56c690307f9fe7a73a795b77a5ad6,2,Black Spot/flipped_horizontal_28.jpg,Black Spot,test,Black Spot::28
+1b2decce517e7b63740bbacc955f96276df56c690307f9fe7a73a795b77a5ad6,2,Black Spot/mirrored_28.jpg,Black Spot,test,Black Spot::28
+769e79892ae51c750c9cd46485d28ff9f2447c0c1179506b2a33ee81dbb60a03,2,Black Spot/flipped_horizontal_298.jpg,Black Spot,train,Black Spot::298
+769e79892ae51c750c9cd46485d28ff9f2447c0c1179506b2a33ee81dbb60a03,2,Black Spot/mirrored_298.jpg,Black Spot,train,Black Spot::298
+c7b73a306b0aabeab07d46f5cbb5c0b6226c9763e815b250af721a1d5799670a,2,Black Spot/flipped_horizontal_325.jpg,Black Spot,train,Black Spot::325
+c7b73a306b0aabeab07d46f5cbb5c0b6226c9763e815b250af721a1d5799670a,2,Black Spot/mirrored_325.jpg,Black Spot,train,Black Spot::325
+64ef63651d4e9f38e1bebe8d4ac99f0f018ac5dbe15feabecb592ce72714673b,2,Black Spot/flipped_horizontal_352.jpg,Black Spot,train,Black Spot::352
+64ef63651d4e9f38e1bebe8d4ac99f0f018ac5dbe15feabecb592ce72714673b,2,Black Spot/mirrored_352.jpg,Black Spot,train,Black Spot::352
+a699f061c2cd98131dd75891346579ab387ee6a36bb654cde1f87bf67c5a58d2,2,Black Spot/flipped_horizontal_379.jpg,Black Spot,test,Black Spot::379
+a699f061c2cd98131dd75891346579ab387ee6a36bb654cde1f87bf67c5a58d2,2,Black Spot/mirrored_379.jpg,Black Spot,test,Black Spot::379
+59aa46f9d58e12e678f995d56f9be821c3ee3943166feda64a2d6534e2c07a05,2,Black Spot/flipped_horizontal_406.jpg,Black Spot,test,Black Spot::406
+59aa46f9d58e12e678f995d56f9be821c3ee3943166feda64a2d6534e2c07a05,2,Black Spot/mirrored_406.jpg,Black Spot,test,Black Spot::406
+8b01ae7c920a0ba17169d0e25edb3a8cc1f29a4fa21355bfdb9cc4da0dbb4818,2,Black Spot/flipped_horizontal_433.jpg,Black Spot,train,Black Spot::433
+8b01ae7c920a0ba17169d0e25edb3a8cc1f29a4fa21355bfdb9cc4da0dbb4818,2,Black Spot/mirrored_433.jpg,Black Spot,train,Black Spot::433
+e206e7bee1d08b990cf914055520147c28ae5f8c938e21a16e6e86d717f8c2e2,2,Black Spot/flipped_horizontal_460.jpg,Black Spot,test,Black Spot::460
+e206e7bee1d08b990cf914055520147c28ae5f8c938e21a16e6e86d717f8c2e2,2,Black Spot/mirrored_460.jpg,Black Spot,test,Black Spot::460
+231860303cb4dc8d0af412fdcfcc121d8b84ab6464212cf872f652ed3d66da96,2,Black Spot/flipped_horizontal_487.jpg,Black Spot,train,Black Spot::487
+231860303cb4dc8d0af412fdcfcc121d8b84ab6464212cf872f652ed3d66da96,2,Black Spot/mirrored_487.jpg,Black Spot,train,Black Spot::487
+24d94350dd9c423700de4b512710ad3eeaa93094045db121cd0e1b389ed01770,2,Black Spot/flipped_horizontal_514.jpg,Black Spot,train,Black Spot::514
+24d94350dd9c423700de4b512710ad3eeaa93094045db121cd0e1b389ed01770,2,Black Spot/mirrored_514.jpg,Black Spot,train,Black Spot::514
+49d64d347605d56de9b0f017688a766a65cc813d6b7ca7f56d74aa9a305309b6,2,Black Spot/flipped_horizontal_541.jpg,Black Spot,train,Black Spot::541
+49d64d347605d56de9b0f017688a766a65cc813d6b7ca7f56d74aa9a305309b6,2,Black Spot/mirrored_541.jpg,Black Spot,train,Black Spot::541
+88a465038dcb793b91a300c4d0ddbcc91d7b32b31c84ee94e2f9423ebeb5107b,2,Black Spot/flipped_horizontal_55.jpg,Black Spot,val,Black Spot::55
+88a465038dcb793b91a300c4d0ddbcc91d7b32b31c84ee94e2f9423ebeb5107b,2,Black Spot/mirrored_55.jpg,Black Spot,val,Black Spot::55
+a0def9a95e61f2c3ff90f7885d2378e3df3fbfef1d9cbfea4c21b3bfabb26f9a,2,Black Spot/flipped_horizontal_568.jpg,Black Spot,train,Black Spot::568
+a0def9a95e61f2c3ff90f7885d2378e3df3fbfef1d9cbfea4c21b3bfabb26f9a,2,Black Spot/mirrored_568.jpg,Black Spot,train,Black Spot::568
+bed87627f2be4455c8264c04e3b08abb0f9da0a57e446bfb6324a169d824d316,2,Black Spot/flipped_horizontal_595.jpg,Black Spot,train,Black Spot::595
+bed87627f2be4455c8264c04e3b08abb0f9da0a57e446bfb6324a169d824d316,2,Black Spot/mirrored_595.jpg,Black Spot,train,Black Spot::595
+34586d26010a3d2e234b88f92d3cc968bb547b474784447878ac78f939b881ca,2,Black Spot/flipped_horizontal_622.jpg,Black Spot,train,Black Spot::622
+34586d26010a3d2e234b88f92d3cc968bb547b474784447878ac78f939b881ca,2,Black Spot/mirrored_622.jpg,Black Spot,train,Black Spot::622
+dea9be2037f5f9121c0226dcc3b49a20544bc6ca3f9e1c058a3d5735105895c8,2,Black Spot/flipped_horizontal_649.jpg,Black Spot,train,Black Spot::649
+dea9be2037f5f9121c0226dcc3b49a20544bc6ca3f9e1c058a3d5735105895c8,2,Black Spot/mirrored_649.jpg,Black Spot,train,Black Spot::649
+2e4e4e6a59ffdab7d1d7df26825f0bdbd936d3b6d9c303e4b19135a5bbe193db,2,Black Spot/flipped_horizontal_676.jpg,Black Spot,train,Black Spot::676
+2e4e4e6a59ffdab7d1d7df26825f0bdbd936d3b6d9c303e4b19135a5bbe193db,2,Black Spot/mirrored_676.jpg,Black Spot,train,Black Spot::676
+198cf9b88848ae80393268a13dc29134cb2ab6b7779d95baa5ed28597c21df87,2,Black Spot/flipped_horizontal_703.jpg,Black Spot,train,Black Spot::703
+198cf9b88848ae80393268a13dc29134cb2ab6b7779d95baa5ed28597c21df87,2,Black Spot/mirrored_703.jpg,Black Spot,train,Black Spot::703
+5f0509ff5c6dc63b3520d775130e034e8c00023808d3b94e2fe95de455960a85,2,Black Spot/flipped_horizontal_730.jpg,Black Spot,val,Black Spot::730
+5f0509ff5c6dc63b3520d775130e034e8c00023808d3b94e2fe95de455960a85,2,Black Spot/mirrored_730.jpg,Black Spot,val,Black Spot::730
+cf9cd185bd1bc90d443b936ee00fa24b9f3a17fa1c874647e1fc317948f15919,2,Black Spot/flipped_horizontal_757.jpg,Black Spot,train,Black Spot::757
+cf9cd185bd1bc90d443b936ee00fa24b9f3a17fa1c874647e1fc317948f15919,2,Black Spot/mirrored_757.jpg,Black Spot,train,Black Spot::757
+0d709ef62575620b56d992c623c361e2ad886de6e1e4526e65ff997029e153a0,2,Black Spot/flipped_horizontal_784.jpg,Black Spot,train,Black Spot::784
+0d709ef62575620b56d992c623c361e2ad886de6e1e4526e65ff997029e153a0,2,Black Spot/mirrored_784.jpg,Black Spot,train,Black Spot::784
+9d02c3c7e5255c32545f905f3d6dbc84a0b98659668dc1cd62cf259099e85531,2,Black Spot/flipped_horizontal_811.jpg,Black Spot,train,Black Spot::811
+9d02c3c7e5255c32545f905f3d6dbc84a0b98659668dc1cd62cf259099e85531,2,Black Spot/mirrored_811.jpg,Black Spot,train,Black Spot::811
+3362b062c04a16c763cde73ffe75446ab499d290dc698f8b8abdd3a9a15b83ac,2,Black Spot/flipped_horizontal_82.jpg,Black Spot,train,Black Spot::82
+3362b062c04a16c763cde73ffe75446ab499d290dc698f8b8abdd3a9a15b83ac,2,Black Spot/mirrored_82.jpg,Black Spot,train,Black Spot::82
+1b6a4ba1b94224a38e8370526cd4a9c787f6c1f030269cc0faa07275a947ff54,2,Black Spot/flipped_horizontal_838.jpg,Black Spot,train,Black Spot::838
+1b6a4ba1b94224a38e8370526cd4a9c787f6c1f030269cc0faa07275a947ff54,2,Black Spot/mirrored_838.jpg,Black Spot,train,Black Spot::838
+e382d6de2a5f75a4e7289b3b6c8a7a516a6b5d2b59dba55e78f789438e81e3b1,2,Black Spot/flipped_horizontal_865.jpg,Black Spot,train,Black Spot::865
+e382d6de2a5f75a4e7289b3b6c8a7a516a6b5d2b59dba55e78f789438e81e3b1,2,Black Spot/mirrored_865.jpg,Black Spot,train,Black Spot::865
+b08d431ac6ca4cc39517d2ba46835684936d2a0bc6b7876816937e4031756ed4,2,Black Spot/flipped_horizontal_892.jpg,Black Spot,train,Black Spot::892
+b08d431ac6ca4cc39517d2ba46835684936d2a0bc6b7876816937e4031756ed4,2,Black Spot/mirrored_892.jpg,Black Spot,train,Black Spot::892
+fb57b9cccdb13c5cefd5a885d33bf02a5ebe50f3f7e90c7df409ee2ac88f8e4e,2,Black Spot/flipped_horizontal_919.jpg,Black Spot,val,Black Spot::919
+fb57b9cccdb13c5cefd5a885d33bf02a5ebe50f3f7e90c7df409ee2ac88f8e4e,2,Black Spot/mirrored_919.jpg,Black Spot,val,Black Spot::919
+9d98bfec8d842b9b80256f1f5ae825349252cfba132e3e2759db2b038fd30e43,2,Black Spot/flipped_horizontal_946.jpg,Black Spot,train,Black Spot::946
+9d98bfec8d842b9b80256f1f5ae825349252cfba132e3e2759db2b038fd30e43,2,Black Spot/mirrored_946.jpg,Black Spot,train,Black Spot::946
+0a6b8a3a4a28e0b129e9362ce168a14d6598651d4295bbe8f4543fcd591c7ee8,2,Black Spot/flipped_horizontal_973.jpg,Black Spot,train,Black Spot::973
+0a6b8a3a4a28e0b129e9362ce168a14d6598651d4295bbe8f4543fcd591c7ee8,2,Black Spot/mirrored_973.jpg,Black Spot,train,Black Spot::973
+6acd5db715c8f768ab93dc92abb9bb146c28a09593da93268f2138152170a02d,2,Healthy Leaf/flipped_horizontal_1.jpg,Healthy Leaf,train,Healthy Leaf::1
+6acd5db715c8f768ab93dc92abb9bb146c28a09593da93268f2138152170a02d,2,Healthy Leaf/mirrored_1.jpg,Healthy Leaf,train,Healthy Leaf::1
+78006a2d2fd179d8284191d1e224a1177d4f2ec149ac56710dc35d18ebaae4a6,2,Healthy Leaf/flipped_horizontal_1000.jpg,Healthy Leaf,val,Healthy Leaf::1000
+78006a2d2fd179d8284191d1e224a1177d4f2ec149ac56710dc35d18ebaae4a6,2,Healthy Leaf/mirrored_1000.jpg,Healthy Leaf,val,Healthy Leaf::1000
+5a758c0bf00832e965a8cce46dbe52ba41560e9e9c190c68bde56acce562c34d,2,Healthy Leaf/flipped_horizontal_1027.jpg,Healthy Leaf,train,Healthy Leaf::1027
+5a758c0bf00832e965a8cce46dbe52ba41560e9e9c190c68bde56acce562c34d,2,Healthy Leaf/mirrored_1027.jpg,Healthy Leaf,train,Healthy Leaf::1027
+5328fb8df1f4449421a029eabd13ab154f54bcf7ae21c39129ac410cd7ff09ae,2,Healthy Leaf/flipped_horizontal_1054.jpg,Healthy Leaf,train,Healthy Leaf::1054
+5328fb8df1f4449421a029eabd13ab154f54bcf7ae21c39129ac410cd7ff09ae,2,Healthy Leaf/mirrored_1054.jpg,Healthy Leaf,train,Healthy Leaf::1054
+1897cbbdd33923675db1a5936cfb75145376b4039cf49e9ee8ed9dd0c6b1610c,2,Healthy Leaf/flipped_horizontal_1081.jpg,Healthy Leaf,test,Healthy Leaf::1081
+1897cbbdd33923675db1a5936cfb75145376b4039cf49e9ee8ed9dd0c6b1610c,2,Healthy Leaf/mirrored_1081.jpg,Healthy Leaf,test,Healthy Leaf::1081
+cc42702f38414940d629d6a2f9e89aae0e3afbec00dc614797fcf627541d768b,2,Healthy Leaf/flipped_horizontal_109.jpg,Healthy Leaf,train,Healthy Leaf::109
+cc42702f38414940d629d6a2f9e89aae0e3afbec00dc614797fcf627541d768b,2,Healthy Leaf/mirrored_109.jpg,Healthy Leaf,train,Healthy Leaf::109
+77248f3df95b9d38d79039ff4454f3e8509caf3cb08226ed2438b1a368e47903,2,Healthy Leaf/flipped_horizontal_1108.jpg,Healthy Leaf,train,Healthy Leaf::1108
+77248f3df95b9d38d79039ff4454f3e8509caf3cb08226ed2438b1a368e47903,2,Healthy Leaf/mirrored_1108.jpg,Healthy Leaf,train,Healthy Leaf::1108
+8c1275a420efd4ac87f3761e2540025f30085d77df4fcd7741df1af98ec8b6b9,2,Healthy Leaf/flipped_horizontal_1135.jpg,Healthy Leaf,train,Healthy Leaf::1135
+8c1275a420efd4ac87f3761e2540025f30085d77df4fcd7741df1af98ec8b6b9,2,Healthy Leaf/mirrored_1135.jpg,Healthy Leaf,train,Healthy Leaf::1135
+6e13b33fb108481a5892c39c8f113f88fc68c2bc983a193523c91bdfbca6b06a,2,Healthy Leaf/flipped_horizontal_1162.jpg,Healthy Leaf,val,Healthy Leaf::1162
+6e13b33fb108481a5892c39c8f113f88fc68c2bc983a193523c91bdfbca6b06a,2,Healthy Leaf/mirrored_1162.jpg,Healthy Leaf,val,Healthy Leaf::1162
+875c9b9b9dec1977263efa786f6662476d33a088428c8f8ed27bcdfe23fe82a3,2,Healthy Leaf/flipped_horizontal_1189.jpg,Healthy Leaf,train,Healthy Leaf::1189
+875c9b9b9dec1977263efa786f6662476d33a088428c8f8ed27bcdfe23fe82a3,2,Healthy Leaf/mirrored_1189.jpg,Healthy Leaf,train,Healthy Leaf::1189
+8eb2d4996d8e27de9a69223b909ed17199bb3dac1086b4617de3e3294b599ccb,2,Healthy Leaf/flipped_horizontal_1216.jpg,Healthy Leaf,train,Healthy Leaf::1216
+8eb2d4996d8e27de9a69223b909ed17199bb3dac1086b4617de3e3294b599ccb,2,Healthy Leaf/mirrored_1216.jpg,Healthy Leaf,train,Healthy Leaf::1216
+6efb6aa1da95519ebb9b9e7fb37ff74f52dea1e142bbc1fb3c4565ee2de1bfc0,2,Healthy Leaf/flipped_horizontal_1243.jpg,Healthy Leaf,train,Healthy Leaf::1243
+6efb6aa1da95519ebb9b9e7fb37ff74f52dea1e142bbc1fb3c4565ee2de1bfc0,2,Healthy Leaf/mirrored_1243.jpg,Healthy Leaf,train,Healthy Leaf::1243
+ea13a184bc2e6469c3a6789f9a1bd154b306726d90cacce526c1df81bfcca090,2,Healthy Leaf/flipped_horizontal_1270.jpg,Healthy Leaf,test,Healthy Leaf::1270
+ea13a184bc2e6469c3a6789f9a1bd154b306726d90cacce526c1df81bfcca090,2,Healthy Leaf/mirrored_1270.jpg,Healthy Leaf,test,Healthy Leaf::1270
+8f9402b05704f16d6a38fe0eefde2b0edbc56304bfde9138f7f96fa8752b0557,2,Healthy Leaf/flipped_horizontal_1297.jpg,Healthy Leaf,train,Healthy Leaf::1297
+8f9402b05704f16d6a38fe0eefde2b0edbc56304bfde9138f7f96fa8752b0557,2,Healthy Leaf/mirrored_1297.jpg,Healthy Leaf,train,Healthy Leaf::1297
+119e90b147a8df139e36d25f67bd3b7d86876274a6391149f28aef91f1859953,2,Healthy Leaf/flipped_horizontal_1324.jpg,Healthy Leaf,train,Healthy Leaf::1324
+119e90b147a8df139e36d25f67bd3b7d86876274a6391149f28aef91f1859953,2,Healthy Leaf/mirrored_1324.jpg,Healthy Leaf,train,Healthy Leaf::1324
+c02f05a304970ad7ed7ce8ac052c9007b547eb3570e25abb57eae9f333b033e1,2,Healthy Leaf/flipped_horizontal_1351.jpg,Healthy Leaf,train,Healthy Leaf::1351
+c02f05a304970ad7ed7ce8ac052c9007b547eb3570e25abb57eae9f333b033e1,2,Healthy Leaf/mirrored_1351.jpg,Healthy Leaf,train,Healthy Leaf::1351
+96ab5b66bf7fa744b779ad9c746dd48ae923650f7354b5f6257b0db6585502e3,2,Healthy Leaf/flipped_horizontal_136.jpg,Healthy Leaf,val,Healthy Leaf::136
+96ab5b66bf7fa744b779ad9c746dd48ae923650f7354b5f6257b0db6585502e3,2,Healthy Leaf/mirrored_136.jpg,Healthy Leaf,val,Healthy Leaf::136
+a8bee80332bee83785778c9a209453f46b142b184223351983773b97e1b73161,2,Healthy Leaf/flipped_horizontal_1378.jpg,Healthy Leaf,train,Healthy Leaf::1378
+a8bee80332bee83785778c9a209453f46b142b184223351983773b97e1b73161,2,Healthy Leaf/mirrored_1378.jpg,Healthy Leaf,train,Healthy Leaf::1378
+b7d68f597ad8d2bd6471e498481cbe6830c7a081666a53229509512a830e4963,2,Healthy Leaf/flipped_horizontal_1405.jpg,Healthy Leaf,val,Healthy Leaf::1405
+b7d68f597ad8d2bd6471e498481cbe6830c7a081666a53229509512a830e4963,2,Healthy Leaf/mirrored_1405.jpg,Healthy Leaf,val,Healthy Leaf::1405
+a02516e3ea0cce30eb945138430324a6b9d75b5dc306891b8724911c2e881081,2,Healthy Leaf/flipped_horizontal_1432.jpg,Healthy Leaf,train,Healthy Leaf::1432
+a02516e3ea0cce30eb945138430324a6b9d75b5dc306891b8724911c2e881081,2,Healthy Leaf/mirrored_1432.jpg,Healthy Leaf,train,Healthy Leaf::1432
+a40fe7f301cc50ac9efcb4e817b305182496304faa9c21f2f8252038d0b4551d,2,Healthy Leaf/flipped_horizontal_1459.jpg,Healthy Leaf,train,Healthy Leaf::1459
+a40fe7f301cc50ac9efcb4e817b305182496304faa9c21f2f8252038d0b4551d,2,Healthy Leaf/mirrored_1459.jpg,Healthy Leaf,train,Healthy Leaf::1459
+060182248e5ff47bef6dde56733d6738fa4b7d68a600fa82995f37c718f2d599,2,Healthy Leaf/flipped_horizontal_1486.jpg,Healthy Leaf,train,Healthy Leaf::1486
+060182248e5ff47bef6dde56733d6738fa4b7d68a600fa82995f37c718f2d599,2,Healthy Leaf/mirrored_1486.jpg,Healthy Leaf,train,Healthy Leaf::1486
+1389d7a394ead11294fb474a14748261eb6559558dbec185b3a49a1d5e273535,2,Healthy Leaf/flipped_horizontal_163.jpg,Healthy Leaf,val,Healthy Leaf::163
+1389d7a394ead11294fb474a14748261eb6559558dbec185b3a49a1d5e273535,2,Healthy Leaf/mirrored_163.jpg,Healthy Leaf,val,Healthy Leaf::163
+c915b7abc6ac7feaa9966425922fdb33606c5a916256c2273152defd0a87d83f,2,Healthy Leaf/flipped_horizontal_190.jpg,Healthy Leaf,test,Healthy Leaf::190
+c915b7abc6ac7feaa9966425922fdb33606c5a916256c2273152defd0a87d83f,2,Healthy Leaf/mirrored_190.jpg,Healthy Leaf,test,Healthy Leaf::190
+c7539fa8b2a81fabeb923c3b040cf3f2d3171916954df04fe295d73284f99ffe,2,Healthy Leaf/flipped_horizontal_217.jpg,Healthy Leaf,test,Healthy Leaf::217
+c7539fa8b2a81fabeb923c3b040cf3f2d3171916954df04fe295d73284f99ffe,2,Healthy Leaf/mirrored_217.jpg,Healthy Leaf,test,Healthy Leaf::217
+a540bd245d55a196ea2470e26c36f898decd7ccf04f369d93d077eb92e0bb81b,2,Healthy Leaf/flipped_horizontal_244.jpg,Healthy Leaf,train,Healthy Leaf::244
+a540bd245d55a196ea2470e26c36f898decd7ccf04f369d93d077eb92e0bb81b,2,Healthy Leaf/mirrored_244.jpg,Healthy Leaf,train,Healthy Leaf::244
+2ed63e3a39203e24a738c35386d84a88fd312bcb516eb10c5bce85a8dce19c27,2,Healthy Leaf/flipped_horizontal_271.jpg,Healthy Leaf,train,Healthy Leaf::271
+2ed63e3a39203e24a738c35386d84a88fd312bcb516eb10c5bce85a8dce19c27,2,Healthy Leaf/mirrored_271.jpg,Healthy Leaf,train,Healthy Leaf::271
+7c5c81503a44eb935106570b4c425dd0ba86de01449e40ae981b6eaecd6445fb,2,Healthy Leaf/flipped_horizontal_28.jpg,Healthy Leaf,test,Healthy Leaf::28
+7c5c81503a44eb935106570b4c425dd0ba86de01449e40ae981b6eaecd6445fb,2,Healthy Leaf/mirrored_28.jpg,Healthy Leaf,test,Healthy Leaf::28
+1d2fbb1dc3b875fa5c0ee6590f62278a95e8bb16198e7dbd295c1ae286f14340,2,Healthy Leaf/flipped_horizontal_298.jpg,Healthy Leaf,train,Healthy Leaf::298
+1d2fbb1dc3b875fa5c0ee6590f62278a95e8bb16198e7dbd295c1ae286f14340,2,Healthy Leaf/mirrored_298.jpg,Healthy Leaf,train,Healthy Leaf::298
+71800543c1b0a5fb5ec471f22c36f856a9819138aeb8bf0f378029a18aa668b2,2,Healthy Leaf/flipped_horizontal_325.jpg,Healthy Leaf,train,Healthy Leaf::325
+71800543c1b0a5fb5ec471f22c36f856a9819138aeb8bf0f378029a18aa668b2,2,Healthy Leaf/mirrored_325.jpg,Healthy Leaf,train,Healthy Leaf::325
+8e900b47e79b07ca6f368a41108ff21508ac2310b33e5e8824fcd7dfec45f552,2,Healthy Leaf/flipped_horizontal_352.jpg,Healthy Leaf,train,Healthy Leaf::352
+8e900b47e79b07ca6f368a41108ff21508ac2310b33e5e8824fcd7dfec45f552,2,Healthy Leaf/mirrored_352.jpg,Healthy Leaf,train,Healthy Leaf::352
+e9bff0624bebc47f650f7198ee37bd33df9d182c1f263313f2fcb5121a6ade7c,2,Healthy Leaf/flipped_horizontal_379.jpg,Healthy Leaf,test,Healthy Leaf::379
+e9bff0624bebc47f650f7198ee37bd33df9d182c1f263313f2fcb5121a6ade7c,2,Healthy Leaf/mirrored_379.jpg,Healthy Leaf,test,Healthy Leaf::379
+f3ad4f0eaa10d88082fa80b0f18cba056d0cb1e07b4ea9ef4ec64f93dffea888,2,Healthy Leaf/flipped_horizontal_406.jpg,Healthy Leaf,test,Healthy Leaf::406
+f3ad4f0eaa10d88082fa80b0f18cba056d0cb1e07b4ea9ef4ec64f93dffea888,2,Healthy Leaf/mirrored_406.jpg,Healthy Leaf,test,Healthy Leaf::406
+b186dd03a98b0cd1011f96577dedf336fb916f021d8a95ff41379753c8fd7691,2,Healthy Leaf/flipped_horizontal_433.jpg,Healthy Leaf,train,Healthy Leaf::433
+b186dd03a98b0cd1011f96577dedf336fb916f021d8a95ff41379753c8fd7691,2,Healthy Leaf/mirrored_433.jpg,Healthy Leaf,train,Healthy Leaf::433
+50ac33094888a97e109cd0b9d9247f9ad16e849107cc58598f97f0d595c25968,2,Healthy Leaf/flipped_horizontal_460.jpg,Healthy Leaf,test,Healthy Leaf::460
+50ac33094888a97e109cd0b9d9247f9ad16e849107cc58598f97f0d595c25968,2,Healthy Leaf/mirrored_460.jpg,Healthy Leaf,test,Healthy Leaf::460
+2b00bf6b8ebdbdc85da500a983cbb17ac9979e6bcc764a4859a931d9ffa7cad2,2,Healthy Leaf/flipped_horizontal_487.jpg,Healthy Leaf,train,Healthy Leaf::487
+2b00bf6b8ebdbdc85da500a983cbb17ac9979e6bcc764a4859a931d9ffa7cad2,2,Healthy Leaf/mirrored_487.jpg,Healthy Leaf,train,Healthy Leaf::487
+fd887b39e4971ed7deca9cb45f1272a31dc7853893aa9579f52f48b1145e79c0,2,Healthy Leaf/flipped_horizontal_514.jpg,Healthy Leaf,train,Healthy Leaf::514
+fd887b39e4971ed7deca9cb45f1272a31dc7853893aa9579f52f48b1145e79c0,2,Healthy Leaf/mirrored_514.jpg,Healthy Leaf,train,Healthy Leaf::514
+d6040f901f81475ec618574e1b71378f7f3f9046f0190982cf66d493cb43ba77,2,Healthy Leaf/flipped_horizontal_541.jpg,Healthy Leaf,train,Healthy Leaf::541
+d6040f901f81475ec618574e1b71378f7f3f9046f0190982cf66d493cb43ba77,2,Healthy Leaf/mirrored_541.jpg,Healthy Leaf,train,Healthy Leaf::541
+29bc28bdfb9512bf98a76a0402d19fe337980b9403d597f4748a736e84ef80f9,2,Healthy Leaf/flipped_horizontal_55.jpg,Healthy Leaf,val,Healthy Leaf::55
+29bc28bdfb9512bf98a76a0402d19fe337980b9403d597f4748a736e84ef80f9,2,Healthy Leaf/mirrored_55.jpg,Healthy Leaf,val,Healthy Leaf::55
+37f8407b2b187ccbb58a13c54c7b768336af62445f6371b6e1a1acceb210d6c3,2,Healthy Leaf/flipped_horizontal_568.jpg,Healthy Leaf,train,Healthy Leaf::568
+37f8407b2b187ccbb58a13c54c7b768336af62445f6371b6e1a1acceb210d6c3,2,Healthy Leaf/mirrored_568.jpg,Healthy Leaf,train,Healthy Leaf::568
+fbe5a8f856a67b45023c560e56173495f928899875be54cbd3996549040575b0,2,Healthy Leaf/flipped_horizontal_595.jpg,Healthy Leaf,train,Healthy Leaf::595
+fbe5a8f856a67b45023c560e56173495f928899875be54cbd3996549040575b0,2,Healthy Leaf/mirrored_595.jpg,Healthy Leaf,train,Healthy Leaf::595
+357316a2571e7d09f6cef31d998aac849b3cd7ede4f52b720eddf462859e137a,2,Healthy Leaf/flipped_horizontal_622.jpg,Healthy Leaf,train,Healthy Leaf::622
+357316a2571e7d09f6cef31d998aac849b3cd7ede4f52b720eddf462859e137a,2,Healthy Leaf/mirrored_622.jpg,Healthy Leaf,train,Healthy Leaf::622
+5321c11a08d8a41a39829ab96a85f2880a77bb3230d7af1b07d7cc5c89396772,2,Healthy Leaf/flipped_horizontal_649.jpg,Healthy Leaf,train,Healthy Leaf::649
+5321c11a08d8a41a39829ab96a85f2880a77bb3230d7af1b07d7cc5c89396772,2,Healthy Leaf/mirrored_649.jpg,Healthy Leaf,train,Healthy Leaf::649
+64935c286451d26a5693a1e5ad951b420fc536b56395febc87c81ba7cddd6d80,2,Healthy Leaf/flipped_horizontal_676.jpg,Healthy Leaf,train,Healthy Leaf::676
+64935c286451d26a5693a1e5ad951b420fc536b56395febc87c81ba7cddd6d80,2,Healthy Leaf/mirrored_676.jpg,Healthy Leaf,train,Healthy Leaf::676
+7892c1dcb0d9580055815d285aa7da009fd71f3804b3e6c1946e90807407ccbd,2,Healthy Leaf/flipped_horizontal_703.jpg,Healthy Leaf,train,Healthy Leaf::703
+7892c1dcb0d9580055815d285aa7da009fd71f3804b3e6c1946e90807407ccbd,2,Healthy Leaf/mirrored_703.jpg,Healthy Leaf,train,Healthy Leaf::703
+29a1c418755c9a5225e9a1351052c8a9512c2ac2f6237e8844f1e19bde4d2cb4,2,Healthy Leaf/flipped_horizontal_730.jpg,Healthy Leaf,val,Healthy Leaf::730
+29a1c418755c9a5225e9a1351052c8a9512c2ac2f6237e8844f1e19bde4d2cb4,2,Healthy Leaf/mirrored_730.jpg,Healthy Leaf,val,Healthy Leaf::730
+f7702f023ffd64d4ba1871e1337152eeb2d3094c2737c82fe39f1fcd0331c14e,2,Healthy Leaf/flipped_horizontal_757.jpg,Healthy Leaf,train,Healthy Leaf::757
+f7702f023ffd64d4ba1871e1337152eeb2d3094c2737c82fe39f1fcd0331c14e,2,Healthy Leaf/mirrored_757.jpg,Healthy Leaf,train,Healthy Leaf::757
+7f60a11396d5f62cd4902b596116add6aed1bd8f89b3bf52e211eaecad5071e7,2,Healthy Leaf/flipped_horizontal_784.jpg,Healthy Leaf,train,Healthy Leaf::784
+7f60a11396d5f62cd4902b596116add6aed1bd8f89b3bf52e211eaecad5071e7,2,Healthy Leaf/mirrored_784.jpg,Healthy Leaf,train,Healthy Leaf::784
+61049a1bdcb8492896431fac6673acd308d1cbf43c732093cc030b231c1f1777,2,Healthy Leaf/flipped_horizontal_811.jpg,Healthy Leaf,train,Healthy Leaf::811
+61049a1bdcb8492896431fac6673acd308d1cbf43c732093cc030b231c1f1777,2,Healthy Leaf/mirrored_811.jpg,Healthy Leaf,train,Healthy Leaf::811
+55339ad214f5476e32be88db8331029fda38ff46e8011cff22a611a2a7072004,2,Healthy Leaf/flipped_horizontal_82.jpg,Healthy Leaf,train,Healthy Leaf::82
+55339ad214f5476e32be88db8331029fda38ff46e8011cff22a611a2a7072004,2,Healthy Leaf/mirrored_82.jpg,Healthy Leaf,train,Healthy Leaf::82
+4141670c2f68ed1ae59a61d76e51ecc06e73627421bac08cf0fe82644066414f,2,Healthy Leaf/flipped_horizontal_838.jpg,Healthy Leaf,train,Healthy Leaf::838
+4141670c2f68ed1ae59a61d76e51ecc06e73627421bac08cf0fe82644066414f,2,Healthy Leaf/mirrored_838.jpg,Healthy Leaf,train,Healthy Leaf::838
+c3584fa88263b8db2831b7848bdd7af27e755cde6bbe57c7a2331a40d6f1ff68,2,Healthy Leaf/flipped_horizontal_865.jpg,Healthy Leaf,train,Healthy Leaf::865
+c3584fa88263b8db2831b7848bdd7af27e755cde6bbe57c7a2331a40d6f1ff68,2,Healthy Leaf/mirrored_865.jpg,Healthy Leaf,train,Healthy Leaf::865
+a40ac03f3b3d9cb54f3c4545a097edde705402fa144f69330d36020589332654,2,Healthy Leaf/flipped_horizontal_892.jpg,Healthy Leaf,train,Healthy Leaf::892
+a40ac03f3b3d9cb54f3c4545a097edde705402fa144f69330d36020589332654,2,Healthy Leaf/mirrored_892.jpg,Healthy Leaf,train,Healthy Leaf::892
+5d608a535d7ff0301f28592928751a21cab35da09927de4f0d9406810c8aa4de,2,Healthy Leaf/flipped_horizontal_919.jpg,Healthy Leaf,val,Healthy Leaf::919
+5d608a535d7ff0301f28592928751a21cab35da09927de4f0d9406810c8aa4de,2,Healthy Leaf/mirrored_919.jpg,Healthy Leaf,val,Healthy Leaf::919
+832c903c3b412463d5e3615e15ecbece7be8ad77a16c72a0f4815844e9210e52,2,Healthy Leaf/flipped_horizontal_946.jpg,Healthy Leaf,train,Healthy Leaf::946
+832c903c3b412463d5e3615e15ecbece7be8ad77a16c72a0f4815844e9210e52,2,Healthy Leaf/mirrored_946.jpg,Healthy Leaf,train,Healthy Leaf::946
+e6d4dde26bd9e9287cddd2ded6d3e77fe0f38e60fdaaeff793201d5b5e3623f5,2,Healthy Leaf/flipped_horizontal_973.jpg,Healthy Leaf,train,Healthy Leaf::973
+e6d4dde26bd9e9287cddd2ded6d3e77fe0f38e60fdaaeff793201d5b5e3623f5,2,Healthy Leaf/mirrored_973.jpg,Healthy Leaf,train,Healthy Leaf::973
+55c9e84fe56b7d55e3da85d2413cfeff823fdc8997577e97fffe7df339b89be2,2,Insect Chewing Damage/flipped_horizontal_1.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1
+55c9e84fe56b7d55e3da85d2413cfeff823fdc8997577e97fffe7df339b89be2,2,Insect Chewing Damage/mirrored_1.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1
+3e563c502d3bb2c87a527876cef4e8cd2bb99cb16aa71c26300decd827a1198f,2,Insect Chewing Damage/flipped_horizontal_1000.jpg,Insect Chewing Damage,val,Insect Chewing Damage::1000
+3e563c502d3bb2c87a527876cef4e8cd2bb99cb16aa71c26300decd827a1198f,2,Insect Chewing Damage/mirrored_1000.jpg,Insect Chewing Damage,val,Insect Chewing Damage::1000
+3c2f4db698898fa6340df9e0c16a0fe2ed0fdc21f355673c9ac05812d21213b4,2,Insect Chewing Damage/flipped_horizontal_1027.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1027
+3c2f4db698898fa6340df9e0c16a0fe2ed0fdc21f355673c9ac05812d21213b4,2,Insect Chewing Damage/mirrored_1027.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1027
+68fc62daf211438612b089d3addb5c43b802081db3690329011abf18314115dd,2,Insect Chewing Damage/flipped_horizontal_1054.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1054
+68fc62daf211438612b089d3addb5c43b802081db3690329011abf18314115dd,2,Insect Chewing Damage/mirrored_1054.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1054
+76bbcf70b3a7e2d0341d672be415c30254a20fd95bf86f313852d936f975466f,2,Insect Chewing Damage/flipped_horizontal_1081.jpg,Insect Chewing Damage,test,Insect Chewing Damage::1081
+76bbcf70b3a7e2d0341d672be415c30254a20fd95bf86f313852d936f975466f,2,Insect Chewing Damage/mirrored_1081.jpg,Insect Chewing Damage,test,Insect Chewing Damage::1081
+9344690c9f6787c0ff6fa47f1efb53b7167ff29a79426a60727e1922e8ca104b,2,Insect Chewing Damage/flipped_horizontal_109.jpg,Insect Chewing Damage,train,Insect Chewing Damage::109
+9344690c9f6787c0ff6fa47f1efb53b7167ff29a79426a60727e1922e8ca104b,2,Insect Chewing Damage/mirrored_109.jpg,Insect Chewing Damage,train,Insect Chewing Damage::109
+5e54b4a8d92ffcc13d68ea5a742cbb5871f5f6fd4b0a74f97d6775ada685708d,2,Insect Chewing Damage/flipped_horizontal_1108.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1108
+5e54b4a8d92ffcc13d68ea5a742cbb5871f5f6fd4b0a74f97d6775ada685708d,2,Insect Chewing Damage/mirrored_1108.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1108
+0d3919b1b002ef17e009f45f4a49975d10493b195670536e5660ad21f33c6302,2,Insect Chewing Damage/flipped_horizontal_1135.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1135
+0d3919b1b002ef17e009f45f4a49975d10493b195670536e5660ad21f33c6302,2,Insect Chewing Damage/mirrored_1135.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1135
+2486cc3ff22487dba33198f30344796d83f3786305fa5db56e819809934eacf8,2,Insect Chewing Damage/flipped_horizontal_1162.jpg,Insect Chewing Damage,val,Insect Chewing Damage::1162
+2486cc3ff22487dba33198f30344796d83f3786305fa5db56e819809934eacf8,2,Insect Chewing Damage/mirrored_1162.jpg,Insect Chewing Damage,val,Insect Chewing Damage::1162
+31570adc82cdaf34161ea2f33db4fe96bfd701900259a9326e60b78e11bcca67,2,Insect Chewing Damage/flipped_horizontal_1189.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1189
+31570adc82cdaf34161ea2f33db4fe96bfd701900259a9326e60b78e11bcca67,2,Insect Chewing Damage/mirrored_1189.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1189
+42d34761d759e18549d0c990bafeedfd3b692c751e300a389f2b9d9327f8d905,2,Insect Chewing Damage/flipped_horizontal_1216.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1216
+42d34761d759e18549d0c990bafeedfd3b692c751e300a389f2b9d9327f8d905,2,Insect Chewing Damage/mirrored_1216.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1216
+ef3ae2a0e4bfbb58bd9157745d61f12dcee9afe4f43ab603d08e4471b9dbacbb,2,Insect Chewing Damage/flipped_horizontal_1243.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1243
+ef3ae2a0e4bfbb58bd9157745d61f12dcee9afe4f43ab603d08e4471b9dbacbb,2,Insect Chewing Damage/mirrored_1243.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1243
+3b47645eb7cf60bd46d12db17ef425d0cc453f3fcbda16985c38a71cd15b2bcf,2,Insect Chewing Damage/flipped_horizontal_1270.jpg,Insect Chewing Damage,test,Insect Chewing Damage::1270
+3b47645eb7cf60bd46d12db17ef425d0cc453f3fcbda16985c38a71cd15b2bcf,2,Insect Chewing Damage/mirrored_1270.jpg,Insect Chewing Damage,test,Insect Chewing Damage::1270
+d7a6029412c10f9a5642397bac5c8290cf6646e2e0e896403fe5c5bd4e62af5e,2,Insect Chewing Damage/flipped_horizontal_1297.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1297
+d7a6029412c10f9a5642397bac5c8290cf6646e2e0e896403fe5c5bd4e62af5e,2,Insect Chewing Damage/mirrored_1297.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1297
+335211449ec6e244bf6bf3e19232ceaf4d6b249829699ba86a95606413ca13d9,2,Insect Chewing Damage/flipped_horizontal_1324.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1324
+335211449ec6e244bf6bf3e19232ceaf4d6b249829699ba86a95606413ca13d9,2,Insect Chewing Damage/mirrored_1324.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1324
+a2dface60973c7e69561e0b505f8ac750f069e19eaab9185399334629284fc61,2,Insect Chewing Damage/flipped_horizontal_1351.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1351
+a2dface60973c7e69561e0b505f8ac750f069e19eaab9185399334629284fc61,2,Insect Chewing Damage/mirrored_1351.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1351
+6529d5307a0c116308f55fc07a1f75e46b3d47d57c12a153c118ff0b9d4305f1,2,Insect Chewing Damage/flipped_horizontal_136.jpg,Insect Chewing Damage,val,Insect Chewing Damage::136
+6529d5307a0c116308f55fc07a1f75e46b3d47d57c12a153c118ff0b9d4305f1,2,Insect Chewing Damage/mirrored_136.jpg,Insect Chewing Damage,val,Insect Chewing Damage::136
+3548cd2e247eae96dfbe0d130f5d1843771e6e0c749645c409f4417d3cc17452,2,Insect Chewing Damage/flipped_horizontal_1378.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1378
+3548cd2e247eae96dfbe0d130f5d1843771e6e0c749645c409f4417d3cc17452,2,Insect Chewing Damage/mirrored_1378.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1378
+5c21eaac2b81ac385e623dd37fa3dd8577b7589acc6d9baf591d16a8b25de2b6,2,Insect Chewing Damage/flipped_horizontal_1405.jpg,Insect Chewing Damage,val,Insect Chewing Damage::1405
+5c21eaac2b81ac385e623dd37fa3dd8577b7589acc6d9baf591d16a8b25de2b6,2,Insect Chewing Damage/mirrored_1405.jpg,Insect Chewing Damage,val,Insect Chewing Damage::1405
+ffc15138579f1fa5f803ef2a7ea57674a4624a09abec9af5983b3903ee9009fe,2,Insect Chewing Damage/flipped_horizontal_1432.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1432
+ffc15138579f1fa5f803ef2a7ea57674a4624a09abec9af5983b3903ee9009fe,2,Insect Chewing Damage/mirrored_1432.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1432
+73ee71bf1711c8415db3abb1e9ba3bc4599b4cf65f2fdec592fa48872bb3af7d,2,Insect Chewing Damage/flipped_horizontal_1459.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1459
+73ee71bf1711c8415db3abb1e9ba3bc4599b4cf65f2fdec592fa48872bb3af7d,2,Insect Chewing Damage/mirrored_1459.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1459
+877c3c57104144de721ab5db14b92f0f7ec42e665f6473244a2c4932374e5654,2,Insect Chewing Damage/flipped_horizontal_1486.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1486
+877c3c57104144de721ab5db14b92f0f7ec42e665f6473244a2c4932374e5654,2,Insect Chewing Damage/mirrored_1486.jpg,Insect Chewing Damage,train,Insect Chewing Damage::1486
+30fbf01f17f5bf26dc4153d81d79cca2450e756298b1aaedb91a9eed46ec0fae,2,Insect Chewing Damage/flipped_horizontal_163.jpg,Insect Chewing Damage,val,Insect Chewing Damage::163
+30fbf01f17f5bf26dc4153d81d79cca2450e756298b1aaedb91a9eed46ec0fae,2,Insect Chewing Damage/mirrored_163.jpg,Insect Chewing Damage,val,Insect Chewing Damage::163
+f83f1390a7b2212c8e4105674e9ad82dacd3d2d9926b01ea388c8fa49e461804,2,Insect Chewing Damage/flipped_horizontal_190.jpg,Insect Chewing Damage,test,Insect Chewing Damage::190
+f83f1390a7b2212c8e4105674e9ad82dacd3d2d9926b01ea388c8fa49e461804,2,Insect Chewing Damage/mirrored_190.jpg,Insect Chewing Damage,test,Insect Chewing Damage::190
+4c00164839c210ebe310b51e7a9df6a47705b76823d66942db970d215bfd01d3,2,Insect Chewing Damage/flipped_horizontal_217.jpg,Insect Chewing Damage,test,Insect Chewing Damage::217
+4c00164839c210ebe310b51e7a9df6a47705b76823d66942db970d215bfd01d3,2,Insect Chewing Damage/mirrored_217.jpg,Insect Chewing Damage,test,Insect Chewing Damage::217
+7649cd4008bab8d8d1685cb4dec135de565d9bf93d5ce9a499f3e01f3c4078f8,2,Insect Chewing Damage/flipped_horizontal_244.jpg,Insect Chewing Damage,train,Insect Chewing Damage::244
+7649cd4008bab8d8d1685cb4dec135de565d9bf93d5ce9a499f3e01f3c4078f8,2,Insect Chewing Damage/mirrored_244.jpg,Insect Chewing Damage,train,Insect Chewing Damage::244
+7be60baa34b47e3e4870cf75f9a484aaf8180a135a20fb05f89c3a321913d0ea,2,Insect Chewing Damage/flipped_horizontal_271.jpg,Insect Chewing Damage,train,Insect Chewing Damage::271
+7be60baa34b47e3e4870cf75f9a484aaf8180a135a20fb05f89c3a321913d0ea,2,Insect Chewing Damage/mirrored_271.jpg,Insect Chewing Damage,train,Insect Chewing Damage::271
+4250e0cc011d49cb3bbd6c3fa225c39885a22fd09b97708ad86af44b340134e6,2,Insect Chewing Damage/flipped_horizontal_28.jpg,Insect Chewing Damage,test,Insect Chewing Damage::28
+4250e0cc011d49cb3bbd6c3fa225c39885a22fd09b97708ad86af44b340134e6,2,Insect Chewing Damage/mirrored_28.jpg,Insect Chewing Damage,test,Insect Chewing Damage::28
+10f3c37da1221cb43f5fa95f6ef1c3894a7268ec082ed64779cba0379b182557,2,Insect Chewing Damage/flipped_horizontal_298.jpg,Insect Chewing Damage,train,Insect Chewing Damage::298
+10f3c37da1221cb43f5fa95f6ef1c3894a7268ec082ed64779cba0379b182557,2,Insect Chewing Damage/mirrored_298.jpg,Insect Chewing Damage,train,Insect Chewing Damage::298
+dddc68c879487c85655f3c3d9015cf8681cc01ece12020b1db158ba2676dfceb,2,Insect Chewing Damage/flipped_horizontal_325.jpg,Insect Chewing Damage,train,Insect Chewing Damage::325
+dddc68c879487c85655f3c3d9015cf8681cc01ece12020b1db158ba2676dfceb,2,Insect Chewing Damage/mirrored_325.jpg,Insect Chewing Damage,train,Insect Chewing Damage::325
+e0005d8eb34b34fa959c1e0972e53852b665b21c91239bcd5270d25702515f6b,2,Insect Chewing Damage/flipped_horizontal_352.jpg,Insect Chewing Damage,train,Insect Chewing Damage::352
+e0005d8eb34b34fa959c1e0972e53852b665b21c91239bcd5270d25702515f6b,2,Insect Chewing Damage/mirrored_352.jpg,Insect Chewing Damage,train,Insect Chewing Damage::352
+a40ac16c20e88ffe70b5df870f6fc64da72135e1f8f6b00b92b665850fe71b21,2,Insect Chewing Damage/flipped_horizontal_379.jpg,Insect Chewing Damage,test,Insect Chewing Damage::379
+a40ac16c20e88ffe70b5df870f6fc64da72135e1f8f6b00b92b665850fe71b21,2,Insect Chewing Damage/mirrored_379.jpg,Insect Chewing Damage,test,Insect Chewing Damage::379
+50af9bb320481c1e4525b7ef7c77f3bef2ceb89154f52a00fc8026dc7d740e50,2,Insect Chewing Damage/flipped_horizontal_406.jpg,Insect Chewing Damage,test,Insect Chewing Damage::406
+50af9bb320481c1e4525b7ef7c77f3bef2ceb89154f52a00fc8026dc7d740e50,2,Insect Chewing Damage/mirrored_406.jpg,Insect Chewing Damage,test,Insect Chewing Damage::406
+277e0d1664845457ee77e51146337fc63672bf58f8393254fa26a0a6cf4a04d1,2,Insect Chewing Damage/flipped_horizontal_433.jpg,Insect Chewing Damage,train,Insect Chewing Damage::433
+277e0d1664845457ee77e51146337fc63672bf58f8393254fa26a0a6cf4a04d1,2,Insect Chewing Damage/mirrored_433.jpg,Insect Chewing Damage,train,Insect Chewing Damage::433
+4d8dcc8daa8637db1aff3f4c44533ca44bcbf190cc696ce85256dea2767a3852,2,Insect Chewing Damage/flipped_horizontal_460.jpg,Insect Chewing Damage,test,Insect Chewing Damage::460
+4d8dcc8daa8637db1aff3f4c44533ca44bcbf190cc696ce85256dea2767a3852,2,Insect Chewing Damage/mirrored_460.jpg,Insect Chewing Damage,test,Insect Chewing Damage::460
+181df1084893b85ddbce4197f5146cee2027374e0e4216ab75c15f6996c72e21,2,Insect Chewing Damage/flipped_horizontal_487.jpg,Insect Chewing Damage,train,Insect Chewing Damage::487
+181df1084893b85ddbce4197f5146cee2027374e0e4216ab75c15f6996c72e21,2,Insect Chewing Damage/mirrored_487.jpg,Insect Chewing Damage,train,Insect Chewing Damage::487
+c70c2201845fe7aa825e24fedce8600eb1b98baf7b9f6a4ef1934bdb922f2499,2,Insect Chewing Damage/flipped_horizontal_514.jpg,Insect Chewing Damage,train,Insect Chewing Damage::514
+c70c2201845fe7aa825e24fedce8600eb1b98baf7b9f6a4ef1934bdb922f2499,2,Insect Chewing Damage/mirrored_514.jpg,Insect Chewing Damage,train,Insect Chewing Damage::514
+72f1616b7b8113cf34c9f91568357c5e288ee567da562b0336d14113a475c3d3,2,Insect Chewing Damage/flipped_horizontal_541.jpg,Insect Chewing Damage,train,Insect Chewing Damage::541
+72f1616b7b8113cf34c9f91568357c5e288ee567da562b0336d14113a475c3d3,2,Insect Chewing Damage/mirrored_541.jpg,Insect Chewing Damage,train,Insect Chewing Damage::541
+3f3760e010f30d80874765f84ecf1007445897aa7da56377e0a759af6ca743c0,2,Insect Chewing Damage/flipped_horizontal_55.jpg,Insect Chewing Damage,val,Insect Chewing Damage::55
+3f3760e010f30d80874765f84ecf1007445897aa7da56377e0a759af6ca743c0,2,Insect Chewing Damage/mirrored_55.jpg,Insect Chewing Damage,val,Insect Chewing Damage::55
+5555259826ddf6d716ae271a8a6785c5e90b9373364b86608113bff18702cbf2,2,Insect Chewing Damage/flipped_horizontal_568.jpg,Insect Chewing Damage,train,Insect Chewing Damage::568
+5555259826ddf6d716ae271a8a6785c5e90b9373364b86608113bff18702cbf2,2,Insect Chewing Damage/mirrored_568.jpg,Insect Chewing Damage,train,Insect Chewing Damage::568
+2caa9f417165101c4048a11e7e5a7cef249460f0d6c8457e3726bf117aa24a90,2,Insect Chewing Damage/flipped_horizontal_595.jpg,Insect Chewing Damage,train,Insect Chewing Damage::595
+2caa9f417165101c4048a11e7e5a7cef249460f0d6c8457e3726bf117aa24a90,2,Insect Chewing Damage/mirrored_595.jpg,Insect Chewing Damage,train,Insect Chewing Damage::595
+6eeac170279e86c5bb47ddcef9c17026ffb102fce966ce5d66ec3758d6f8c3f2,2,Insect Chewing Damage/flipped_horizontal_622.jpg,Insect Chewing Damage,train,Insect Chewing Damage::622
+6eeac170279e86c5bb47ddcef9c17026ffb102fce966ce5d66ec3758d6f8c3f2,2,Insect Chewing Damage/mirrored_622.jpg,Insect Chewing Damage,train,Insect Chewing Damage::622
+8e0377b399d40ab2ef0feb184d808fab448916d39436a87a1947d3858cb80664,2,Insect Chewing Damage/flipped_horizontal_649.jpg,Insect Chewing Damage,train,Insect Chewing Damage::649
+8e0377b399d40ab2ef0feb184d808fab448916d39436a87a1947d3858cb80664,2,Insect Chewing Damage/mirrored_649.jpg,Insect Chewing Damage,train,Insect Chewing Damage::649
+90a0178226cae8d037713fba1dd5ff88f0c6a726cab0c00777a76537cd962f63,2,Insect Chewing Damage/flipped_horizontal_676.jpg,Insect Chewing Damage,train,Insect Chewing Damage::676
+90a0178226cae8d037713fba1dd5ff88f0c6a726cab0c00777a76537cd962f63,2,Insect Chewing Damage/mirrored_676.jpg,Insect Chewing Damage,train,Insect Chewing Damage::676
+49bf27f7d54f0e345ab0d2727caef70e5ffe50fdcf6ac84112cb684d681179a9,2,Insect Chewing Damage/flipped_horizontal_703.jpg,Insect Chewing Damage,train,Insect Chewing Damage::703
+49bf27f7d54f0e345ab0d2727caef70e5ffe50fdcf6ac84112cb684d681179a9,2,Insect Chewing Damage/mirrored_703.jpg,Insect Chewing Damage,train,Insect Chewing Damage::703
+71e20079649dd5bef2c04853e87745406ffe156b10f9a0adfb2702a60515f52a,2,Insect Chewing Damage/flipped_horizontal_730.jpg,Insect Chewing Damage,val,Insect Chewing Damage::730
+71e20079649dd5bef2c04853e87745406ffe156b10f9a0adfb2702a60515f52a,2,Insect Chewing Damage/mirrored_730.jpg,Insect Chewing Damage,val,Insect Chewing Damage::730
+87c2a38d22e95a01199219b8920a96d374cda4fed13a2a0423a8ba068e1a5ab3,2,Insect Chewing Damage/flipped_horizontal_757.jpg,Insect Chewing Damage,train,Insect Chewing Damage::757
+87c2a38d22e95a01199219b8920a96d374cda4fed13a2a0423a8ba068e1a5ab3,2,Insect Chewing Damage/mirrored_757.jpg,Insect Chewing Damage,train,Insect Chewing Damage::757
+3b89c9b8f1b02db4ded870c99f35872110cb2d8374eb091a956818a6898a0440,2,Insect Chewing Damage/flipped_horizontal_784.jpg,Insect Chewing Damage,train,Insect Chewing Damage::784
+3b89c9b8f1b02db4ded870c99f35872110cb2d8374eb091a956818a6898a0440,2,Insect Chewing Damage/mirrored_784.jpg,Insect Chewing Damage,train,Insect Chewing Damage::784
+c6c99157bcb7d7c63a0c9b5e3f3d3d4f7c3f5fc5fb6af77081188c89e15e3be0,2,Insect Chewing Damage/flipped_horizontal_811.jpg,Insect Chewing Damage,train,Insect Chewing Damage::811
+c6c99157bcb7d7c63a0c9b5e3f3d3d4f7c3f5fc5fb6af77081188c89e15e3be0,2,Insect Chewing Damage/mirrored_811.jpg,Insect Chewing Damage,train,Insect Chewing Damage::811
+e91c2d85b04efc81d98fa77629051d1e8e21695fa7c3434d86cf33fdbe6930f0,2,Insect Chewing Damage/flipped_horizontal_82.jpg,Insect Chewing Damage,train,Insect Chewing Damage::82
+e91c2d85b04efc81d98fa77629051d1e8e21695fa7c3434d86cf33fdbe6930f0,2,Insect Chewing Damage/mirrored_82.jpg,Insect Chewing Damage,train,Insect Chewing Damage::82
+a2b623500f6b6ba6d83fb6b81005c08f6148af350f22df8d3a7eb5a5ed4c6975,2,Insect Chewing Damage/flipped_horizontal_838.jpg,Insect Chewing Damage,train,Insect Chewing Damage::838
+a2b623500f6b6ba6d83fb6b81005c08f6148af350f22df8d3a7eb5a5ed4c6975,2,Insect Chewing Damage/mirrored_838.jpg,Insect Chewing Damage,train,Insect Chewing Damage::838
+e750ca31f47ea60a6e7cb71e6ad90ee7d9195f0e5e84d0a2e855fb5f4721831e,2,Insect Chewing Damage/flipped_horizontal_865.jpg,Insect Chewing Damage,train,Insect Chewing Damage::865
+e750ca31f47ea60a6e7cb71e6ad90ee7d9195f0e5e84d0a2e855fb5f4721831e,2,Insect Chewing Damage/mirrored_865.jpg,Insect Chewing Damage,train,Insect Chewing Damage::865
+5a572d536e8241fe540a083243cb212113262d560e673ac27526a3719c9fc285,2,Insect Chewing Damage/flipped_horizontal_892.jpg,Insect Chewing Damage,train,Insect Chewing Damage::892
+5a572d536e8241fe540a083243cb212113262d560e673ac27526a3719c9fc285,2,Insect Chewing Damage/mirrored_892.jpg,Insect Chewing Damage,train,Insect Chewing Damage::892
+2f0cadc8506be716c965ef11e8705dee0a359741efba7c44b18fae669407a315,2,Insect Chewing Damage/flipped_horizontal_919.jpg,Insect Chewing Damage,val,Insect Chewing Damage::919
+2f0cadc8506be716c965ef11e8705dee0a359741efba7c44b18fae669407a315,2,Insect Chewing Damage/mirrored_919.jpg,Insect Chewing Damage,val,Insect Chewing Damage::919
+ff70011e334b7c824ec04d32c13cd19425c043c84a52bf17bb6dee4308b33178,2,Insect Chewing Damage/flipped_horizontal_946.jpg,Insect Chewing Damage,train,Insect Chewing Damage::946
+ff70011e334b7c824ec04d32c13cd19425c043c84a52bf17bb6dee4308b33178,2,Insect Chewing Damage/mirrored_946.jpg,Insect Chewing Damage,train,Insect Chewing Damage::946
+f14b9573b01f39a17985fc528e9951ae10b759d96d50309e22f99aab9a0a0d7a,2,Insect Chewing Damage/flipped_horizontal_973.jpg,Insect Chewing Damage,train,Insect Chewing Damage::973
+f14b9573b01f39a17985fc528e9951ae10b759d96d50309e22f99aab9a0a0d7a,2,Insect Chewing Damage/mirrored_973.jpg,Insect Chewing Damage,train,Insect Chewing Damage::973
+82405810caaee9ece2478d56cdd76ad6b9d13a8baf7bf54a847335f0b6fafff4,2,Leaf Blight Disease/flipped_horizontal_1.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1
+82405810caaee9ece2478d56cdd76ad6b9d13a8baf7bf54a847335f0b6fafff4,2,Leaf Blight Disease/mirrored_1.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1
+2ea4aa370f7da28251174f4799d8c9d7f8f92c2010803854b183c6ac3d9c34a8,2,Leaf Blight Disease/flipped_horizontal_1000.jpg,Leaf Blight Disease,val,Leaf Blight Disease::1000
+2ea4aa370f7da28251174f4799d8c9d7f8f92c2010803854b183c6ac3d9c34a8,2,Leaf Blight Disease/mirrored_1000.jpg,Leaf Blight Disease,val,Leaf Blight Disease::1000
+64db162d78b319eeedec1050040a6109ca9d329dbc507947239c2f7aeea8fd19,2,Leaf Blight Disease/flipped_horizontal_1027.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1027
+64db162d78b319eeedec1050040a6109ca9d329dbc507947239c2f7aeea8fd19,2,Leaf Blight Disease/mirrored_1027.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1027
+d693aa71b9cf7e385cc0adc94097758249061dc802152878ec31051836f9847f,2,Leaf Blight Disease/flipped_horizontal_1054.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1054
+d693aa71b9cf7e385cc0adc94097758249061dc802152878ec31051836f9847f,2,Leaf Blight Disease/mirrored_1054.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1054
+ae2df414db92393f548bc36d23c1516297acc40bdbc739e28fba28c3eb478cc6,2,Leaf Blight Disease/flipped_horizontal_1081.jpg,Leaf Blight Disease,test,Leaf Blight Disease::1081
+ae2df414db92393f548bc36d23c1516297acc40bdbc739e28fba28c3eb478cc6,2,Leaf Blight Disease/mirrored_1081.jpg,Leaf Blight Disease,test,Leaf Blight Disease::1081
+4e5c6140011b2e31e3963c95fba345fa91dd6c352b65d44f93d83ad06243f33f,2,Leaf Blight Disease/flipped_horizontal_109.jpg,Leaf Blight Disease,train,Leaf Blight Disease::109
+4e5c6140011b2e31e3963c95fba345fa91dd6c352b65d44f93d83ad06243f33f,2,Leaf Blight Disease/mirrored_109.jpg,Leaf Blight Disease,train,Leaf Blight Disease::109
+c6822405c610ed71d09fa644a602cb651ab79309b8cbf88a3b01549df65a97a8,2,Leaf Blight Disease/flipped_horizontal_1108.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1108
+c6822405c610ed71d09fa644a602cb651ab79309b8cbf88a3b01549df65a97a8,2,Leaf Blight Disease/mirrored_1108.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1108
+ca0a99a8ee284106b78b20770984e274ca8e1d5b92221e84d0bd2e084de1c13b,2,Leaf Blight Disease/flipped_horizontal_1135.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1135
+ca0a99a8ee284106b78b20770984e274ca8e1d5b92221e84d0bd2e084de1c13b,2,Leaf Blight Disease/mirrored_1135.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1135
+e0c5befaaf0c377e135de7547672243f2a193c67b59afee1db66615724823f49,2,Leaf Blight Disease/flipped_horizontal_1162.jpg,Leaf Blight Disease,val,Leaf Blight Disease::1162
+e0c5befaaf0c377e135de7547672243f2a193c67b59afee1db66615724823f49,2,Leaf Blight Disease/mirrored_1162.jpg,Leaf Blight Disease,val,Leaf Blight Disease::1162
+d7c36ac12966fd954d5c0edb4207c86c25da2fa9f6fd354c06857550c9fcb7ce,2,Leaf Blight Disease/flipped_horizontal_1189.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1189
+d7c36ac12966fd954d5c0edb4207c86c25da2fa9f6fd354c06857550c9fcb7ce,2,Leaf Blight Disease/mirrored_1189.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1189
+06c20bfd81df132ef7e5989b2a17d760f62aad3e9aef5affae6dc2d029794398,2,Leaf Blight Disease/flipped_horizontal_1216.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1216
+06c20bfd81df132ef7e5989b2a17d760f62aad3e9aef5affae6dc2d029794398,2,Leaf Blight Disease/mirrored_1216.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1216
+bdb1c79023fed53f4e0b73ddf19ccbf21522de43a28280768e98433411f2f307,2,Leaf Blight Disease/flipped_horizontal_1243.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1243
+bdb1c79023fed53f4e0b73ddf19ccbf21522de43a28280768e98433411f2f307,2,Leaf Blight Disease/mirrored_1243.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1243
+9fc4f11a949db655f5d592b37b0133b82e65774f1b560de4442579d97d5c9051,2,Leaf Blight Disease/flipped_horizontal_1270.jpg,Leaf Blight Disease,test,Leaf Blight Disease::1270
+9fc4f11a949db655f5d592b37b0133b82e65774f1b560de4442579d97d5c9051,2,Leaf Blight Disease/mirrored_1270.jpg,Leaf Blight Disease,test,Leaf Blight Disease::1270
+5ed3cd7d4ca499e39c890b85f3b04700bb8b5f549eb5cdb3fcb0feb43af7574e,2,Leaf Blight Disease/flipped_horizontal_1297.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1297
+5ed3cd7d4ca499e39c890b85f3b04700bb8b5f549eb5cdb3fcb0feb43af7574e,2,Leaf Blight Disease/mirrored_1297.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1297
+47ab7fc0c29c7eab495987dcd15fb3e0473ab37849e35743aacca40e8f71d53e,2,Leaf Blight Disease/flipped_horizontal_1324.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1324
+47ab7fc0c29c7eab495987dcd15fb3e0473ab37849e35743aacca40e8f71d53e,2,Leaf Blight Disease/mirrored_1324.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1324
+56a624d3c120f14fb7f5bf3f980a6244f2a41afc0b40f3b0de0b4891689a2572,2,Leaf Blight Disease/flipped_horizontal_1351.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1351
+56a624d3c120f14fb7f5bf3f980a6244f2a41afc0b40f3b0de0b4891689a2572,2,Leaf Blight Disease/mirrored_1351.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1351
+ea0c580c844380fd96a07f29ae9abec21fbf8d5faffc2cafa0142199e3f194e4,2,Leaf Blight Disease/flipped_horizontal_136.jpg,Leaf Blight Disease,val,Leaf Blight Disease::136
+ea0c580c844380fd96a07f29ae9abec21fbf8d5faffc2cafa0142199e3f194e4,2,Leaf Blight Disease/mirrored_136.jpg,Leaf Blight Disease,val,Leaf Blight Disease::136
+62867b8092f99dc6ede78a0f90e8a435030faa2a369bb9fd2f6dad52a25bb3aa,2,Leaf Blight Disease/flipped_horizontal_1378.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1378
+62867b8092f99dc6ede78a0f90e8a435030faa2a369bb9fd2f6dad52a25bb3aa,2,Leaf Blight Disease/mirrored_1378.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1378
+572687671ca5b34284352c4a2712a9f3f9a04e02d5902cb0f4222f2f08954175,2,Leaf Blight Disease/flipped_horizontal_1405.jpg,Leaf Blight Disease,val,Leaf Blight Disease::1405
+572687671ca5b34284352c4a2712a9f3f9a04e02d5902cb0f4222f2f08954175,2,Leaf Blight Disease/mirrored_1405.jpg,Leaf Blight Disease,val,Leaf Blight Disease::1405
+c5301b9e3d9cbaf57581540589dec1a076ffbb3d46e2a911b1820cb9d725dcb8,2,Leaf Blight Disease/flipped_horizontal_1432.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1432
+c5301b9e3d9cbaf57581540589dec1a076ffbb3d46e2a911b1820cb9d725dcb8,2,Leaf Blight Disease/mirrored_1432.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1432
+f10792388824e6b5e2dcfed1b74bdec1d0fc186a81956e31a142a7dee2f86c2f,2,Leaf Blight Disease/flipped_horizontal_1459.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1459
+f10792388824e6b5e2dcfed1b74bdec1d0fc186a81956e31a142a7dee2f86c2f,2,Leaf Blight Disease/mirrored_1459.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1459
+16e4a87ed5a2f97a86eb2e2e003476667cf91c055da9066bc83fba46a417a6c7,2,Leaf Blight Disease/flipped_horizontal_1486.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1486
+16e4a87ed5a2f97a86eb2e2e003476667cf91c055da9066bc83fba46a417a6c7,2,Leaf Blight Disease/mirrored_1486.jpg,Leaf Blight Disease,train,Leaf Blight Disease::1486
+ce925f889e06d5063b8e4ce991bf995dcb517153422b7c3bf65166bee2b4532b,2,Leaf Blight Disease/flipped_horizontal_163.jpg,Leaf Blight Disease,val,Leaf Blight Disease::163
+ce925f889e06d5063b8e4ce991bf995dcb517153422b7c3bf65166bee2b4532b,2,Leaf Blight Disease/mirrored_163.jpg,Leaf Blight Disease,val,Leaf Blight Disease::163
+207394298f8bdb148143344372ef4b450505cab5282645d10e777e52949971a2,2,Leaf Blight Disease/flipped_horizontal_190.jpg,Leaf Blight Disease,test,Leaf Blight Disease::190
+207394298f8bdb148143344372ef4b450505cab5282645d10e777e52949971a2,2,Leaf Blight Disease/mirrored_190.jpg,Leaf Blight Disease,test,Leaf Blight Disease::190
+f39c9139baea36f74c1a4de3b0082fc80479bc66ab66ab9d70cfa00978914e3a,2,Leaf Blight Disease/flipped_horizontal_217.jpg,Leaf Blight Disease,test,Leaf Blight Disease::217
+f39c9139baea36f74c1a4de3b0082fc80479bc66ab66ab9d70cfa00978914e3a,2,Leaf Blight Disease/mirrored_217.jpg,Leaf Blight Disease,test,Leaf Blight Disease::217
+a0faf0e27bdbdfb299a6bc2bb22040bcc5779605e1f61da9ab3badfdaaee45f1,2,Leaf Blight Disease/flipped_horizontal_244.jpg,Leaf Blight Disease,train,Leaf Blight Disease::244
+a0faf0e27bdbdfb299a6bc2bb22040bcc5779605e1f61da9ab3badfdaaee45f1,2,Leaf Blight Disease/mirrored_244.jpg,Leaf Blight Disease,train,Leaf Blight Disease::244
+65ad19960f3cf447f1d6f8c73e9ef68a9fb93a1858f28eda1ce7227955eaf244,2,Leaf Blight Disease/flipped_horizontal_271.jpg,Leaf Blight Disease,train,Leaf Blight Disease::271
+65ad19960f3cf447f1d6f8c73e9ef68a9fb93a1858f28eda1ce7227955eaf244,2,Leaf Blight Disease/mirrored_271.jpg,Leaf Blight Disease,train,Leaf Blight Disease::271
+6e319c319dd5e67ae270bd556a7e479f8984ed09e3fce1c8f79c6ccdc4d0be29,2,Leaf Blight Disease/flipped_horizontal_28.jpg,Leaf Blight Disease,test,Leaf Blight Disease::28
+6e319c319dd5e67ae270bd556a7e479f8984ed09e3fce1c8f79c6ccdc4d0be29,2,Leaf Blight Disease/mirrored_28.jpg,Leaf Blight Disease,test,Leaf Blight Disease::28
+24766f29e269acb56a71b05c48c79f299ca90c8e5dd8d9d8405e903fdbaac988,2,Leaf Blight Disease/flipped_horizontal_298.jpg,Leaf Blight Disease,train,Leaf Blight Disease::298
+24766f29e269acb56a71b05c48c79f299ca90c8e5dd8d9d8405e903fdbaac988,2,Leaf Blight Disease/mirrored_298.jpg,Leaf Blight Disease,train,Leaf Blight Disease::298
+1b8c68958ed08c628e53d2a42a3a70862253d879c70e19389c277cbf89e07f1f,2,Leaf Blight Disease/flipped_horizontal_325.jpg,Leaf Blight Disease,train,Leaf Blight Disease::325
+1b8c68958ed08c628e53d2a42a3a70862253d879c70e19389c277cbf89e07f1f,2,Leaf Blight Disease/mirrored_325.jpg,Leaf Blight Disease,train,Leaf Blight Disease::325
+1f873271b69cbd36a10814a49a7dc38e345fa70c30555d38d35f96ab7f75c86c,2,Leaf Blight Disease/flipped_horizontal_352.jpg,Leaf Blight Disease,train,Leaf Blight Disease::352
+1f873271b69cbd36a10814a49a7dc38e345fa70c30555d38d35f96ab7f75c86c,2,Leaf Blight Disease/mirrored_352.jpg,Leaf Blight Disease,train,Leaf Blight Disease::352
+9e2bbd5ec5ade26aa255a5d1b0d603ee68b134fd5e92f4a46bd8b83bb0dac6f2,2,Leaf Blight Disease/flipped_horizontal_379.jpg,Leaf Blight Disease,test,Leaf Blight Disease::379
+9e2bbd5ec5ade26aa255a5d1b0d603ee68b134fd5e92f4a46bd8b83bb0dac6f2,2,Leaf Blight Disease/mirrored_379.jpg,Leaf Blight Disease,test,Leaf Blight Disease::379
+f174062752d63a2086dfcc93cb4118685fecedf712c5d3c0fbfe4d40ab70f32b,2,Leaf Blight Disease/flipped_horizontal_406.jpg,Leaf Blight Disease,test,Leaf Blight Disease::406
+f174062752d63a2086dfcc93cb4118685fecedf712c5d3c0fbfe4d40ab70f32b,2,Leaf Blight Disease/mirrored_406.jpg,Leaf Blight Disease,test,Leaf Blight Disease::406
+04d5df8984004ab52eae17580eaae9fe910335606805c11c4b73329aaf7325df,2,Leaf Blight Disease/flipped_horizontal_433.jpg,Leaf Blight Disease,train,Leaf Blight Disease::433
+04d5df8984004ab52eae17580eaae9fe910335606805c11c4b73329aaf7325df,2,Leaf Blight Disease/mirrored_433.jpg,Leaf Blight Disease,train,Leaf Blight Disease::433
+b5f2c30dfcb95925f0601b744e301bce3ccf06faeb26b195e7213f8436edc653,2,Leaf Blight Disease/flipped_horizontal_460.jpg,Leaf Blight Disease,test,Leaf Blight Disease::460
+b5f2c30dfcb95925f0601b744e301bce3ccf06faeb26b195e7213f8436edc653,2,Leaf Blight Disease/mirrored_460.jpg,Leaf Blight Disease,test,Leaf Blight Disease::460
+1a93c009c9b150ac30016ec62b2abbfe81a8ac01f8d81405367bcc80bd8a5648,2,Leaf Blight Disease/flipped_horizontal_487.jpg,Leaf Blight Disease,train,Leaf Blight Disease::487
+1a93c009c9b150ac30016ec62b2abbfe81a8ac01f8d81405367bcc80bd8a5648,2,Leaf Blight Disease/mirrored_487.jpg,Leaf Blight Disease,train,Leaf Blight Disease::487
+a055beb7fb0381e372d3224ac7575dda72a64c228911fb7976c2d85db04a4d5a,2,Leaf Blight Disease/flipped_horizontal_514.jpg,Leaf Blight Disease,train,Leaf Blight Disease::514
+a055beb7fb0381e372d3224ac7575dda72a64c228911fb7976c2d85db04a4d5a,2,Leaf Blight Disease/mirrored_514.jpg,Leaf Blight Disease,train,Leaf Blight Disease::514
+42b755b76d11dd935dcde45ed8acc86b04973a4828f65b775e17f2c3d4f023db,2,Leaf Blight Disease/flipped_horizontal_541.jpg,Leaf Blight Disease,train,Leaf Blight Disease::541
+42b755b76d11dd935dcde45ed8acc86b04973a4828f65b775e17f2c3d4f023db,2,Leaf Blight Disease/mirrored_541.jpg,Leaf Blight Disease,train,Leaf Blight Disease::541
+f248256101dfcd664e57925bbb247486a14082d9a70b5f4a239c85cf9d314587,2,Leaf Blight Disease/flipped_horizontal_55.jpg,Leaf Blight Disease,val,Leaf Blight Disease::55
+f248256101dfcd664e57925bbb247486a14082d9a70b5f4a239c85cf9d314587,2,Leaf Blight Disease/mirrored_55.jpg,Leaf Blight Disease,val,Leaf Blight Disease::55
+4d5f320ad54acdc98c34442e9f5dc3e7d881280c733d7d8fd9b4dd890a7f9220,2,Leaf Blight Disease/flipped_horizontal_568.jpg,Leaf Blight Disease,train,Leaf Blight Disease::568
+4d5f320ad54acdc98c34442e9f5dc3e7d881280c733d7d8fd9b4dd890a7f9220,2,Leaf Blight Disease/mirrored_568.jpg,Leaf Blight Disease,train,Leaf Blight Disease::568
+2da8933b51f97b8c66f375024fd4864c244b2c899e1de8fef63b5756bb2e9c4d,2,Leaf Blight Disease/flipped_horizontal_595.jpg,Leaf Blight Disease,train,Leaf Blight Disease::595
+2da8933b51f97b8c66f375024fd4864c244b2c899e1de8fef63b5756bb2e9c4d,2,Leaf Blight Disease/mirrored_595.jpg,Leaf Blight Disease,train,Leaf Blight Disease::595
+2e41aaf01df207bdb5d6051f439b4104c651df1a0e84fc571e343aa954db7de4,2,Leaf Blight Disease/flipped_horizontal_622.jpg,Leaf Blight Disease,train,Leaf Blight Disease::622
+2e41aaf01df207bdb5d6051f439b4104c651df1a0e84fc571e343aa954db7de4,2,Leaf Blight Disease/mirrored_622.jpg,Leaf Blight Disease,train,Leaf Blight Disease::622
+9762cd5e07f47f5788723e0b9333fffa6c78771d2768226075b93ad803e215f8,2,Leaf Blight Disease/flipped_horizontal_649.jpg,Leaf Blight Disease,train,Leaf Blight Disease::649
+9762cd5e07f47f5788723e0b9333fffa6c78771d2768226075b93ad803e215f8,2,Leaf Blight Disease/mirrored_649.jpg,Leaf Blight Disease,train,Leaf Blight Disease::649
+ba58858587eda1f0dca14d5af0a52fefdfffcddff1faa9803f7b31c4f29b9aa7,2,Leaf Blight Disease/flipped_horizontal_676.jpg,Leaf Blight Disease,train,Leaf Blight Disease::676
+ba58858587eda1f0dca14d5af0a52fefdfffcddff1faa9803f7b31c4f29b9aa7,2,Leaf Blight Disease/mirrored_676.jpg,Leaf Blight Disease,train,Leaf Blight Disease::676
+5de054e19e641bb55292c92b68e87f8e7416c72df37a967e8d26c3488595665a,2,Leaf Blight Disease/flipped_horizontal_703.jpg,Leaf Blight Disease,train,Leaf Blight Disease::703
+5de054e19e641bb55292c92b68e87f8e7416c72df37a967e8d26c3488595665a,2,Leaf Blight Disease/mirrored_703.jpg,Leaf Blight Disease,train,Leaf Blight Disease::703
+ac6ef04c3ba686a34e70a696d5285ee21a3cf09e82b376742849e1e2bf6c59d7,2,Leaf Blight Disease/flipped_horizontal_730.jpg,Leaf Blight Disease,val,Leaf Blight Disease::730
+ac6ef04c3ba686a34e70a696d5285ee21a3cf09e82b376742849e1e2bf6c59d7,2,Leaf Blight Disease/mirrored_730.jpg,Leaf Blight Disease,val,Leaf Blight Disease::730
+cbec60ea943c698a5effe02331e7a4ac10e41592c266b2cbd46004d510fe0009,2,Leaf Blight Disease/flipped_horizontal_757.jpg,Leaf Blight Disease,train,Leaf Blight Disease::757
+cbec60ea943c698a5effe02331e7a4ac10e41592c266b2cbd46004d510fe0009,2,Leaf Blight Disease/mirrored_757.jpg,Leaf Blight Disease,train,Leaf Blight Disease::757
+d04546e39d7ea11d3ee0f74ed24c4b86f35a2a7ba9edb08ad38835d045972c27,2,Leaf Blight Disease/flipped_horizontal_784.jpg,Leaf Blight Disease,train,Leaf Blight Disease::784
+d04546e39d7ea11d3ee0f74ed24c4b86f35a2a7ba9edb08ad38835d045972c27,2,Leaf Blight Disease/mirrored_784.jpg,Leaf Blight Disease,train,Leaf Blight Disease::784
+f310a6de27f1eaf1fb160183af8b6e3ccc6f59c74c1197a436420c824e048a3c,2,Leaf Blight Disease/flipped_horizontal_811.jpg,Leaf Blight Disease,train,Leaf Blight Disease::811
+f310a6de27f1eaf1fb160183af8b6e3ccc6f59c74c1197a436420c824e048a3c,2,Leaf Blight Disease/mirrored_811.jpg,Leaf Blight Disease,train,Leaf Blight Disease::811
+804d89d5ae4aaee242c2a4f3fd6170d2cbe3dcad14b45a352ed650713b3c70f9,2,Leaf Blight Disease/flipped_horizontal_82.jpg,Leaf Blight Disease,train,Leaf Blight Disease::82
+804d89d5ae4aaee242c2a4f3fd6170d2cbe3dcad14b45a352ed650713b3c70f9,2,Leaf Blight Disease/mirrored_82.jpg,Leaf Blight Disease,train,Leaf Blight Disease::82
+20b561fc7cfe498ce156545eb1fbb0bb9e996cf90edf3838ef966bd3c3922544,2,Leaf Blight Disease/flipped_horizontal_838.jpg,Leaf Blight Disease,train,Leaf Blight Disease::838
+20b561fc7cfe498ce156545eb1fbb0bb9e996cf90edf3838ef966bd3c3922544,2,Leaf Blight Disease/mirrored_838.jpg,Leaf Blight Disease,train,Leaf Blight Disease::838
+1c16e3ddb687877a2238e2c5b64378aa5f8cc8cbea50976f4bf33ed457663561,2,Leaf Blight Disease/flipped_horizontal_865.jpg,Leaf Blight Disease,train,Leaf Blight Disease::865
+1c16e3ddb687877a2238e2c5b64378aa5f8cc8cbea50976f4bf33ed457663561,2,Leaf Blight Disease/mirrored_865.jpg,Leaf Blight Disease,train,Leaf Blight Disease::865
+1039473974cd45f32e05a028316bf3a0667e2094f4b3ea793ecc180267910bea,2,Leaf Blight Disease/flipped_horizontal_892.jpg,Leaf Blight Disease,train,Leaf Blight Disease::892
+1039473974cd45f32e05a028316bf3a0667e2094f4b3ea793ecc180267910bea,2,Leaf Blight Disease/mirrored_892.jpg,Leaf Blight Disease,train,Leaf Blight Disease::892
+903b007821dbc628a3de88aaf76117935c595b81566e70c0bbd4f0aa8226da67,2,Leaf Blight Disease/flipped_horizontal_919.jpg,Leaf Blight Disease,val,Leaf Blight Disease::919
+903b007821dbc628a3de88aaf76117935c595b81566e70c0bbd4f0aa8226da67,2,Leaf Blight Disease/mirrored_919.jpg,Leaf Blight Disease,val,Leaf Blight Disease::919
+d0a4b75e25924c0603e0de438794bb3f433477e06591e395ade33b7938f80ab0,2,Leaf Blight Disease/flipped_horizontal_946.jpg,Leaf Blight Disease,train,Leaf Blight Disease::946
+d0a4b75e25924c0603e0de438794bb3f433477e06591e395ade33b7938f80ab0,2,Leaf Blight Disease/mirrored_946.jpg,Leaf Blight Disease,train,Leaf Blight Disease::946
+f45323b9988ea0d8737514e4ad7e8db50e311af9ed173d3c5e23afdf3515c3b5,2,Leaf Blight Disease/flipped_horizontal_973.jpg,Leaf Blight Disease,train,Leaf Blight Disease::973
+f45323b9988ea0d8737514e4ad7e8db50e311af9ed173d3c5e23afdf3515c3b5,2,Leaf Blight Disease/mirrored_973.jpg,Leaf Blight Disease,train,Leaf Blight Disease::973
+280dd9831c4f7d7c92313a063ca5020d7a3a19ab5dcfa7146e1bd2f95cd01341,2,Red Rust Disease/flipped_horizontal_1.jpg,Red Rust Disease,train,Red Rust Disease::1
+280dd9831c4f7d7c92313a063ca5020d7a3a19ab5dcfa7146e1bd2f95cd01341,2,Red Rust Disease/mirrored_1.jpg,Red Rust Disease,train,Red Rust Disease::1
+4c683970100c8d8642c3c41439436ca79cd6fb9cc4cfdca9867db457634ca09a,2,Red Rust Disease/flipped_horizontal_1000.jpg,Red Rust Disease,val,Red Rust Disease::1000
+4c683970100c8d8642c3c41439436ca79cd6fb9cc4cfdca9867db457634ca09a,2,Red Rust Disease/mirrored_1000.jpg,Red Rust Disease,val,Red Rust Disease::1000
+e93d24036d40ca9e833e125b17f7497edae1189a393e7bf472c84db3262f7480,2,Red Rust Disease/flipped_horizontal_1027.jpg,Red Rust Disease,train,Red Rust Disease::1027
+e93d24036d40ca9e833e125b17f7497edae1189a393e7bf472c84db3262f7480,2,Red Rust Disease/mirrored_1027.jpg,Red Rust Disease,train,Red Rust Disease::1027
+db2b3777d66d83b871b74ecfaae369f983b22c24fb5c10b347a3f473efc48f94,2,Red Rust Disease/flipped_horizontal_1054.jpg,Red Rust Disease,train,Red Rust Disease::1054
+db2b3777d66d83b871b74ecfaae369f983b22c24fb5c10b347a3f473efc48f94,2,Red Rust Disease/mirrored_1054.jpg,Red Rust Disease,train,Red Rust Disease::1054
+bf87e39e8d8fd012f3f8543e7ef9bc9e5535a3cafb7da35883b85a0423b7e809,2,Red Rust Disease/flipped_horizontal_1081.jpg,Red Rust Disease,test,Red Rust Disease::1081
+bf87e39e8d8fd012f3f8543e7ef9bc9e5535a3cafb7da35883b85a0423b7e809,2,Red Rust Disease/mirrored_1081.jpg,Red Rust Disease,test,Red Rust Disease::1081
+209f36b2300fe2ebbd3482d444fe4d77159b9453e4192d3e79c2106ab5b0408d,2,Red Rust Disease/flipped_horizontal_109.jpg,Red Rust Disease,train,Red Rust Disease::109
+209f36b2300fe2ebbd3482d444fe4d77159b9453e4192d3e79c2106ab5b0408d,2,Red Rust Disease/mirrored_109.jpg,Red Rust Disease,train,Red Rust Disease::109
+0255ddbdee476be73a6e53e9d9dd707cd2b856c3788bfce4862fd27d9c499d38,2,Red Rust Disease/flipped_horizontal_1108.jpg,Red Rust Disease,train,Red Rust Disease::1108
+0255ddbdee476be73a6e53e9d9dd707cd2b856c3788bfce4862fd27d9c499d38,2,Red Rust Disease/mirrored_1108.jpg,Red Rust Disease,train,Red Rust Disease::1108
+2b399a369c2466ba7c79e07d8d2ed5b66c7f500a22bbf892cd0e4135377456e2,2,Red Rust Disease/flipped_horizontal_1135.jpg,Red Rust Disease,train,Red Rust Disease::1135
+2b399a369c2466ba7c79e07d8d2ed5b66c7f500a22bbf892cd0e4135377456e2,2,Red Rust Disease/mirrored_1135.jpg,Red Rust Disease,train,Red Rust Disease::1135
+ad40844fd5878ecb4c0b0a54a86a8d9e479dbd63df57b42f06a86fce51413337,2,Red Rust Disease/flipped_horizontal_1162.jpg,Red Rust Disease,val,Red Rust Disease::1162
+ad40844fd5878ecb4c0b0a54a86a8d9e479dbd63df57b42f06a86fce51413337,2,Red Rust Disease/mirrored_1162.jpg,Red Rust Disease,val,Red Rust Disease::1162
+f306c73658915dc6ad39dc33348a09c98389103052523baed4a2d2298d510f84,2,Red Rust Disease/flipped_horizontal_1189.jpg,Red Rust Disease,train,Red Rust Disease::1189
+f306c73658915dc6ad39dc33348a09c98389103052523baed4a2d2298d510f84,2,Red Rust Disease/mirrored_1189.jpg,Red Rust Disease,train,Red Rust Disease::1189
+e6ee5d2d7fffa0a5a883c0f609d250d22a88f020753893e96b1adab08c47a4bc,2,Red Rust Disease/flipped_horizontal_1216.jpg,Red Rust Disease,train,Red Rust Disease::1216
+e6ee5d2d7fffa0a5a883c0f609d250d22a88f020753893e96b1adab08c47a4bc,2,Red Rust Disease/mirrored_1216.jpg,Red Rust Disease,train,Red Rust Disease::1216
+852db7e9d65fd39eb08b2086a5f6be8cc818694836aa38149660f9e529964a30,2,Red Rust Disease/flipped_horizontal_1243.jpg,Red Rust Disease,train,Red Rust Disease::1243
+852db7e9d65fd39eb08b2086a5f6be8cc818694836aa38149660f9e529964a30,2,Red Rust Disease/mirrored_1243.jpg,Red Rust Disease,train,Red Rust Disease::1243
+78f65e5833244eebc72e76743f96272d009b64c6ae230e93c84ad02e6ad89ac6,2,Red Rust Disease/flipped_horizontal_1270.jpg,Red Rust Disease,test,Red Rust Disease::1270
+78f65e5833244eebc72e76743f96272d009b64c6ae230e93c84ad02e6ad89ac6,2,Red Rust Disease/mirrored_1270.jpg,Red Rust Disease,test,Red Rust Disease::1270
+d7b695de623ed1fb2904513ce4a1f7e4afd427c5245c80971fe5b8ddf28357c4,2,Red Rust Disease/flipped_horizontal_1297.jpg,Red Rust Disease,train,Red Rust Disease::1297
+d7b695de623ed1fb2904513ce4a1f7e4afd427c5245c80971fe5b8ddf28357c4,2,Red Rust Disease/mirrored_1297.jpg,Red Rust Disease,train,Red Rust Disease::1297
+9875de8a12e3144f8671180b5df597de442a83afd7ee3a20cc41ad9f5c8f87fe,2,Red Rust Disease/flipped_horizontal_1324.jpg,Red Rust Disease,train,Red Rust Disease::1324
+9875de8a12e3144f8671180b5df597de442a83afd7ee3a20cc41ad9f5c8f87fe,2,Red Rust Disease/mirrored_1324.jpg,Red Rust Disease,train,Red Rust Disease::1324
+db7db7a8e23739f0101fc0346ffe8541706f1775d3a307adf313fb02ca3a2b65,2,Red Rust Disease/flipped_horizontal_1351.jpg,Red Rust Disease,train,Red Rust Disease::1351
+db7db7a8e23739f0101fc0346ffe8541706f1775d3a307adf313fb02ca3a2b65,2,Red Rust Disease/mirrored_1351.jpg,Red Rust Disease,train,Red Rust Disease::1351
+17b85d2550a9e8f3ce0e51427046810712c1f0aaa230165967ee04442dc64e95,2,Red Rust Disease/flipped_horizontal_136.jpg,Red Rust Disease,val,Red Rust Disease::136
+17b85d2550a9e8f3ce0e51427046810712c1f0aaa230165967ee04442dc64e95,2,Red Rust Disease/mirrored_136.jpg,Red Rust Disease,val,Red Rust Disease::136
+f772ac00fd62b78893180284537b93cfbd8b38bf9368f4d8aa70ef57461a7010,2,Red Rust Disease/flipped_horizontal_1378.jpg,Red Rust Disease,train,Red Rust Disease::1378
+f772ac00fd62b78893180284537b93cfbd8b38bf9368f4d8aa70ef57461a7010,2,Red Rust Disease/mirrored_1378.jpg,Red Rust Disease,train,Red Rust Disease::1378
+de12ef2dc3155ebe49811c63f15bc20c0ce6d686a4c567297e8bd2f9224057fb,2,Red Rust Disease/flipped_horizontal_1405.jpg,Red Rust Disease,val,Red Rust Disease::1405
+de12ef2dc3155ebe49811c63f15bc20c0ce6d686a4c567297e8bd2f9224057fb,2,Red Rust Disease/mirrored_1405.jpg,Red Rust Disease,val,Red Rust Disease::1405
+976d18f738e868f5e8c89c6606a990bff67d2e59a8290beb76a4cfa84e287709,2,Red Rust Disease/flipped_horizontal_1432.jpg,Red Rust Disease,train,Red Rust Disease::1432
+976d18f738e868f5e8c89c6606a990bff67d2e59a8290beb76a4cfa84e287709,2,Red Rust Disease/mirrored_1432.jpg,Red Rust Disease,train,Red Rust Disease::1432
+e2f80c8206d942c28ddc7a3404daf0b0b76317a3f251e2aa5e0a4701d49fe123,2,Red Rust Disease/flipped_horizontal_1459.jpg,Red Rust Disease,train,Red Rust Disease::1459
+e2f80c8206d942c28ddc7a3404daf0b0b76317a3f251e2aa5e0a4701d49fe123,2,Red Rust Disease/mirrored_1459.jpg,Red Rust Disease,train,Red Rust Disease::1459
+6bb762e95cf7f513b28ac5ee5de740469f5f39628400df7992a9055994ff6d97,2,Red Rust Disease/flipped_horizontal_1486.jpg,Red Rust Disease,train,Red Rust Disease::1486
+6bb762e95cf7f513b28ac5ee5de740469f5f39628400df7992a9055994ff6d97,2,Red Rust Disease/mirrored_1486.jpg,Red Rust Disease,train,Red Rust Disease::1486
+20175c340c76203cb5cd974dcb427841ac9598367fbfbcd4b9da575b7d73906d,2,Red Rust Disease/flipped_horizontal_163.jpg,Red Rust Disease,val,Red Rust Disease::163
+20175c340c76203cb5cd974dcb427841ac9598367fbfbcd4b9da575b7d73906d,2,Red Rust Disease/mirrored_163.jpg,Red Rust Disease,val,Red Rust Disease::163
+644d3ad49cb9359d26f11983c1be3f9d863bcc599c139f27c98e276be0604a1b,2,Red Rust Disease/flipped_horizontal_190.jpg,Red Rust Disease,test,Red Rust Disease::190
+644d3ad49cb9359d26f11983c1be3f9d863bcc599c139f27c98e276be0604a1b,2,Red Rust Disease/mirrored_190.jpg,Red Rust Disease,test,Red Rust Disease::190
+27f923b63c9828c8bdaf03d2c44fdd74f30db78fc1f19d1252c0bbac68e6df3f,2,Red Rust Disease/flipped_horizontal_217.jpg,Red Rust Disease,test,Red Rust Disease::217
+27f923b63c9828c8bdaf03d2c44fdd74f30db78fc1f19d1252c0bbac68e6df3f,2,Red Rust Disease/mirrored_217.jpg,Red Rust Disease,test,Red Rust Disease::217
+035b82cf142ca3bfac6160499212d8e2faae3603405602f54a9c72d514bebb19,2,Red Rust Disease/flipped_horizontal_244.jpg,Red Rust Disease,train,Red Rust Disease::244
+035b82cf142ca3bfac6160499212d8e2faae3603405602f54a9c72d514bebb19,2,Red Rust Disease/mirrored_244.jpg,Red Rust Disease,train,Red Rust Disease::244
+fb15f4290b7903a0878bdf942031401db57f09a63dedf137895eb676ff70720e,2,Red Rust Disease/flipped_horizontal_271.jpg,Red Rust Disease,train,Red Rust Disease::271
+fb15f4290b7903a0878bdf942031401db57f09a63dedf137895eb676ff70720e,2,Red Rust Disease/mirrored_271.jpg,Red Rust Disease,train,Red Rust Disease::271
+cbd91dd60d58d18af3f1e1951daf23ba51a851779f7a5802241d54b213ae8273,2,Red Rust Disease/flipped_horizontal_28.jpg,Red Rust Disease,test,Red Rust Disease::28
+cbd91dd60d58d18af3f1e1951daf23ba51a851779f7a5802241d54b213ae8273,2,Red Rust Disease/mirrored_28.jpg,Red Rust Disease,test,Red Rust Disease::28
+adf1fb42e14705818aacb89b7b0eeedcc88463281a7cb34acfc05cc8626482a4,2,Red Rust Disease/flipped_horizontal_298.jpg,Red Rust Disease,train,Red Rust Disease::298
+adf1fb42e14705818aacb89b7b0eeedcc88463281a7cb34acfc05cc8626482a4,2,Red Rust Disease/mirrored_298.jpg,Red Rust Disease,train,Red Rust Disease::298
+f98346247baed1bd9c29960d43f8e9bd3ed8c0fee1e7e39f196818593f9a526a,2,Red Rust Disease/flipped_horizontal_325.jpg,Red Rust Disease,train,Red Rust Disease::325
+f98346247baed1bd9c29960d43f8e9bd3ed8c0fee1e7e39f196818593f9a526a,2,Red Rust Disease/mirrored_325.jpg,Red Rust Disease,train,Red Rust Disease::325
+c565d5e8e34ad76bd0170962e107090030a33468a763bc08c31b3ed0c030d283,2,Red Rust Disease/flipped_horizontal_352.jpg,Red Rust Disease,train,Red Rust Disease::352
+c565d5e8e34ad76bd0170962e107090030a33468a763bc08c31b3ed0c030d283,2,Red Rust Disease/mirrored_352.jpg,Red Rust Disease,train,Red Rust Disease::352
+2b206274d42d199f0a572614375fa98b20d2a642f4ffb64ae3fa79b0385a72f0,2,Red Rust Disease/flipped_horizontal_379.jpg,Red Rust Disease,test,Red Rust Disease::379
+2b206274d42d199f0a572614375fa98b20d2a642f4ffb64ae3fa79b0385a72f0,2,Red Rust Disease/mirrored_379.jpg,Red Rust Disease,test,Red Rust Disease::379
+e4a0ac18f073063a10b32ba02a9aaeaf076b27a4cb2f90fe2f79ae037584c98a,2,Red Rust Disease/flipped_horizontal_406.jpg,Red Rust Disease,test,Red Rust Disease::406
+e4a0ac18f073063a10b32ba02a9aaeaf076b27a4cb2f90fe2f79ae037584c98a,2,Red Rust Disease/mirrored_406.jpg,Red Rust Disease,test,Red Rust Disease::406
+da4a3be5fff40fc7b46d25ef5ed962a868b2b60808e1f53d00d34e879c8d79d1,2,Red Rust Disease/flipped_horizontal_433.jpg,Red Rust Disease,train,Red Rust Disease::433
+da4a3be5fff40fc7b46d25ef5ed962a868b2b60808e1f53d00d34e879c8d79d1,2,Red Rust Disease/mirrored_433.jpg,Red Rust Disease,train,Red Rust Disease::433
+db879b4b5ba417f73ac36bf7074a9a48425d154e6778d2713369a01d0f5cdc3d,2,Red Rust Disease/flipped_horizontal_460.jpg,Red Rust Disease,test,Red Rust Disease::460
+db879b4b5ba417f73ac36bf7074a9a48425d154e6778d2713369a01d0f5cdc3d,2,Red Rust Disease/mirrored_460.jpg,Red Rust Disease,test,Red Rust Disease::460
+1ad4f0a71709f97f26f6743e3a395d84c589dce3152556bf2188da079c5dca1f,2,Red Rust Disease/flipped_horizontal_487.jpg,Red Rust Disease,train,Red Rust Disease::487
+1ad4f0a71709f97f26f6743e3a395d84c589dce3152556bf2188da079c5dca1f,2,Red Rust Disease/mirrored_487.jpg,Red Rust Disease,train,Red Rust Disease::487
+e45f768683bf834b96e2ee9d72e7e6f43cbce25e185f649dcd2922bd937a3acb,2,Red Rust Disease/flipped_horizontal_514.jpg,Red Rust Disease,train,Red Rust Disease::514
+e45f768683bf834b96e2ee9d72e7e6f43cbce25e185f649dcd2922bd937a3acb,2,Red Rust Disease/mirrored_514.jpg,Red Rust Disease,train,Red Rust Disease::514
+d0088b8716b6305db88a321736d3d2dddb56ecaea12e6837070c91ddb0ebfb2b,2,Red Rust Disease/flipped_horizontal_541.jpg,Red Rust Disease,train,Red Rust Disease::541
+d0088b8716b6305db88a321736d3d2dddb56ecaea12e6837070c91ddb0ebfb2b,2,Red Rust Disease/mirrored_541.jpg,Red Rust Disease,train,Red Rust Disease::541
+7e7b0d8d1427a2cf4191353776e0862aa7bf30268ea06d17692aef8021a691f6,2,Red Rust Disease/flipped_horizontal_55.jpg,Red Rust Disease,val,Red Rust Disease::55
+7e7b0d8d1427a2cf4191353776e0862aa7bf30268ea06d17692aef8021a691f6,2,Red Rust Disease/mirrored_55.jpg,Red Rust Disease,val,Red Rust Disease::55
+f99796df2c05383611748f508fe735f8737a66f16db2c870ef9e9d80b685440e,2,Red Rust Disease/flipped_horizontal_568.jpg,Red Rust Disease,train,Red Rust Disease::568
+f99796df2c05383611748f508fe735f8737a66f16db2c870ef9e9d80b685440e,2,Red Rust Disease/mirrored_568.jpg,Red Rust Disease,train,Red Rust Disease::568
+d9b42519dcb5e619f8113d6b9de72440b62d4a284be4ebc562f9038ba5d56056,2,Red Rust Disease/flipped_horizontal_595.jpg,Red Rust Disease,train,Red Rust Disease::595
+d9b42519dcb5e619f8113d6b9de72440b62d4a284be4ebc562f9038ba5d56056,2,Red Rust Disease/mirrored_595.jpg,Red Rust Disease,train,Red Rust Disease::595
+4337d496a56a63d77999754222d51264dc2f811af754320e640a091129d14cca,2,Red Rust Disease/flipped_horizontal_622.jpg,Red Rust Disease,train,Red Rust Disease::622
+4337d496a56a63d77999754222d51264dc2f811af754320e640a091129d14cca,2,Red Rust Disease/mirrored_622.jpg,Red Rust Disease,train,Red Rust Disease::622
+04084383fdeeb6c9ff0207e180591f3460b8f9b1d7a0962aaf520463193cb055,2,Red Rust Disease/flipped_horizontal_649.jpg,Red Rust Disease,train,Red Rust Disease::649
+04084383fdeeb6c9ff0207e180591f3460b8f9b1d7a0962aaf520463193cb055,2,Red Rust Disease/mirrored_649.jpg,Red Rust Disease,train,Red Rust Disease::649
+2bffc888a6752a26ce2b95df6b5e89e6ff83cfdadd15ecec554646658f99b95b,2,Red Rust Disease/flipped_horizontal_676.jpg,Red Rust Disease,train,Red Rust Disease::676
+2bffc888a6752a26ce2b95df6b5e89e6ff83cfdadd15ecec554646658f99b95b,2,Red Rust Disease/mirrored_676.jpg,Red Rust Disease,train,Red Rust Disease::676
+aa643ee4e6e7a03fcfe6af4f09c6bf2a1c7eb6dbc062f79ace94b2734f2ac6aa,2,Red Rust Disease/flipped_horizontal_703.jpg,Red Rust Disease,train,Red Rust Disease::703
+aa643ee4e6e7a03fcfe6af4f09c6bf2a1c7eb6dbc062f79ace94b2734f2ac6aa,2,Red Rust Disease/mirrored_703.jpg,Red Rust Disease,train,Red Rust Disease::703
+f3e59d6e540d917848070fa5fe9107234e437da2a2bb289b0502c76b24c4906a,2,Red Rust Disease/flipped_horizontal_730.jpg,Red Rust Disease,val,Red Rust Disease::730
+f3e59d6e540d917848070fa5fe9107234e437da2a2bb289b0502c76b24c4906a,2,Red Rust Disease/mirrored_730.jpg,Red Rust Disease,val,Red Rust Disease::730
+58031eafce2b9d77b512a159abbc5964d2543031d91a184659dca2cf8bb917e0,2,Red Rust Disease/flipped_horizontal_757.jpg,Red Rust Disease,train,Red Rust Disease::757
+58031eafce2b9d77b512a159abbc5964d2543031d91a184659dca2cf8bb917e0,2,Red Rust Disease/mirrored_757.jpg,Red Rust Disease,train,Red Rust Disease::757
+7fb78738bfe274fcd3cbb77ad67b769d80e71b47a06169f6953edff54f0aa889,2,Red Rust Disease/flipped_horizontal_784.jpg,Red Rust Disease,train,Red Rust Disease::784
+7fb78738bfe274fcd3cbb77ad67b769d80e71b47a06169f6953edff54f0aa889,2,Red Rust Disease/mirrored_784.jpg,Red Rust Disease,train,Red Rust Disease::784
+4196672f26ec50b4b58bc270b197e70a98762ef0b2f5d4995dfffe0808db68a8,2,Red Rust Disease/flipped_horizontal_811.jpg,Red Rust Disease,train,Red Rust Disease::811
+4196672f26ec50b4b58bc270b197e70a98762ef0b2f5d4995dfffe0808db68a8,2,Red Rust Disease/mirrored_811.jpg,Red Rust Disease,train,Red Rust Disease::811
+3b00d743830add5dee680bd51672115191fb0c3a78cdd05d2c93904837167382,2,Red Rust Disease/flipped_horizontal_82.jpg,Red Rust Disease,train,Red Rust Disease::82
+3b00d743830add5dee680bd51672115191fb0c3a78cdd05d2c93904837167382,2,Red Rust Disease/mirrored_82.jpg,Red Rust Disease,train,Red Rust Disease::82
+5d09766683c09d212f29fe76bb4febadb8dd49996b51b40b34d56d01fdd2f811,2,Red Rust Disease/flipped_horizontal_838.jpg,Red Rust Disease,train,Red Rust Disease::838
+5d09766683c09d212f29fe76bb4febadb8dd49996b51b40b34d56d01fdd2f811,2,Red Rust Disease/mirrored_838.jpg,Red Rust Disease,train,Red Rust Disease::838
+59894604f6a9a889fdccaa4dafde36db5321c99b37dec731bcf5f37231b0df19,2,Red Rust Disease/flipped_horizontal_865.jpg,Red Rust Disease,train,Red Rust Disease::865
+59894604f6a9a889fdccaa4dafde36db5321c99b37dec731bcf5f37231b0df19,2,Red Rust Disease/mirrored_865.jpg,Red Rust Disease,train,Red Rust Disease::865
+b349d124211a382c3ae94ee9d673937d7c978f30c2885470edb652d0e6998638,2,Red Rust Disease/flipped_horizontal_892.jpg,Red Rust Disease,train,Red Rust Disease::892
+b349d124211a382c3ae94ee9d673937d7c978f30c2885470edb652d0e6998638,2,Red Rust Disease/mirrored_892.jpg,Red Rust Disease,train,Red Rust Disease::892
+cb7a312f3b744b2708e8d7164647ed17d42749cf31ef2068c41a2c76f8ac92b9,2,Red Rust Disease/flipped_horizontal_919.jpg,Red Rust Disease,val,Red Rust Disease::919
+cb7a312f3b744b2708e8d7164647ed17d42749cf31ef2068c41a2c76f8ac92b9,2,Red Rust Disease/mirrored_919.jpg,Red Rust Disease,val,Red Rust Disease::919
+29c9694ebd5f3c877d0aa72092e8853d59b93d04274d7e6fd9d89ff6e1e1fe9d,2,Red Rust Disease/flipped_horizontal_946.jpg,Red Rust Disease,train,Red Rust Disease::946
+29c9694ebd5f3c877d0aa72092e8853d59b93d04274d7e6fd9d89ff6e1e1fe9d,2,Red Rust Disease/mirrored_946.jpg,Red Rust Disease,train,Red Rust Disease::946
+cf0cfe23e91cc5e2a281b3e2c4a0431d1ce8b3de186df9a04273ecbfde327f32,2,Red Rust Disease/flipped_horizontal_973.jpg,Red Rust Disease,train,Red Rust Disease::973
+cf0cfe23e91cc5e2a281b3e2c4a0431d1ce8b3de186df9a04273ecbfde327f32,2,Red Rust Disease/mirrored_973.jpg,Red Rust Disease,train,Red Rust Disease::973
+42a7f2ad273465d4baba75a002e6d353af3a36c16a56ddfc8b99c73c54227903,2,Yellow Mosaic Virus/flipped_horizontal_1.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1
+42a7f2ad273465d4baba75a002e6d353af3a36c16a56ddfc8b99c73c54227903,2,Yellow Mosaic Virus/mirrored_1.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1
+2fff746ff8d89ee8a80ddadf00ae60baaca380fd1fc9774b89f51080c370cc77,2,Yellow Mosaic Virus/flipped_horizontal_1000.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::1000
+2fff746ff8d89ee8a80ddadf00ae60baaca380fd1fc9774b89f51080c370cc77,2,Yellow Mosaic Virus/mirrored_1000.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::1000
+6b75339526a651b3f569083cd7a6c556bade00b3556a1a5cc4a2a079399e52fc,2,Yellow Mosaic Virus/flipped_horizontal_1027.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1027
+6b75339526a651b3f569083cd7a6c556bade00b3556a1a5cc4a2a079399e52fc,2,Yellow Mosaic Virus/mirrored_1027.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1027
+3bd3dc8528743bd7fb374754673de890ab76af3c99e58d215a845127c656687e,2,Yellow Mosaic Virus/flipped_horizontal_1054.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1054
+3bd3dc8528743bd7fb374754673de890ab76af3c99e58d215a845127c656687e,2,Yellow Mosaic Virus/mirrored_1054.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1054
+a131a661b5c1c705ffdb5bc06fcd234833a243bbc9706f661bb708085d4294bb,2,Yellow Mosaic Virus/flipped_horizontal_1081.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::1081
+a131a661b5c1c705ffdb5bc06fcd234833a243bbc9706f661bb708085d4294bb,2,Yellow Mosaic Virus/mirrored_1081.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::1081
+f09b62398f45324b5b6ac81c44a4b00d4202f74a156a5176517db1d1b3b9190d,2,Yellow Mosaic Virus/flipped_horizontal_109.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::109
+f09b62398f45324b5b6ac81c44a4b00d4202f74a156a5176517db1d1b3b9190d,2,Yellow Mosaic Virus/mirrored_109.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::109
+0867bd758c057e3180d834f33b070df2ebea375f186278a9edf653dbd9d27337,2,Yellow Mosaic Virus/flipped_horizontal_1108.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1108
+0867bd758c057e3180d834f33b070df2ebea375f186278a9edf653dbd9d27337,2,Yellow Mosaic Virus/mirrored_1108.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1108
+eaac475fc0df64068419347955551309b7e0c23b3d3cec919900cc05d00aeb2f,2,Yellow Mosaic Virus/flipped_horizontal_1135.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1135
+eaac475fc0df64068419347955551309b7e0c23b3d3cec919900cc05d00aeb2f,2,Yellow Mosaic Virus/mirrored_1135.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1135
+f85055531817e6cfc2f70eade45c06418eac32d837ae0216b37fd148c699d54f,2,Yellow Mosaic Virus/flipped_horizontal_1162.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::1162
+f85055531817e6cfc2f70eade45c06418eac32d837ae0216b37fd148c699d54f,2,Yellow Mosaic Virus/mirrored_1162.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::1162
+ca02c3eacaddc6c31b45d92bbb26dbd906956e4facc29db2b2df97118895e0cd,2,Yellow Mosaic Virus/flipped_horizontal_1189.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1189
+ca02c3eacaddc6c31b45d92bbb26dbd906956e4facc29db2b2df97118895e0cd,2,Yellow Mosaic Virus/mirrored_1189.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1189
+991ba61310e6be00baae03ec93376a55d81298159808b1c8fda4181486f6b84e,2,Yellow Mosaic Virus/flipped_horizontal_1216.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1216
+991ba61310e6be00baae03ec93376a55d81298159808b1c8fda4181486f6b84e,2,Yellow Mosaic Virus/mirrored_1216.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1216
+3f5649d3cba159741ebadaddbca1fdc5e53a7b96444192e24fe6733f7ec7aeb0,2,Yellow Mosaic Virus/flipped_horizontal_1243.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1243
+3f5649d3cba159741ebadaddbca1fdc5e53a7b96444192e24fe6733f7ec7aeb0,2,Yellow Mosaic Virus/mirrored_1243.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1243
+70d14210594ef452cf32d0ab6409abe6e876723098564dc313a3d9e84c94f215,2,Yellow Mosaic Virus/flipped_horizontal_1270.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::1270
+70d14210594ef452cf32d0ab6409abe6e876723098564dc313a3d9e84c94f215,2,Yellow Mosaic Virus/mirrored_1270.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::1270
+d33b6ee06d579c23c7f1079d8d4d3ebb4b4e2fba3e7a4cf200d682fa701a365c,2,Yellow Mosaic Virus/flipped_horizontal_1297.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1297
+d33b6ee06d579c23c7f1079d8d4d3ebb4b4e2fba3e7a4cf200d682fa701a365c,2,Yellow Mosaic Virus/mirrored_1297.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1297
+6a8e4b9d1c871272e0b0fe5184f19477ee814252b1f9c1f8d25c9f6a73aaf870,2,Yellow Mosaic Virus/flipped_horizontal_1324.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1324
+6a8e4b9d1c871272e0b0fe5184f19477ee814252b1f9c1f8d25c9f6a73aaf870,2,Yellow Mosaic Virus/mirrored_1324.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1324
+2f7d36702d068366c12d9b716a39d28e0d303bfab6c5a2d3eff269c3c8340db9,2,Yellow Mosaic Virus/flipped_horizontal_1351.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1351
+2f7d36702d068366c12d9b716a39d28e0d303bfab6c5a2d3eff269c3c8340db9,2,Yellow Mosaic Virus/mirrored_1351.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1351
+73ed236276f38d7713b0b1aef77715c718a704cbdb0017d568b6734a237e4fc3,2,Yellow Mosaic Virus/flipped_horizontal_136.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::136
+73ed236276f38d7713b0b1aef77715c718a704cbdb0017d568b6734a237e4fc3,2,Yellow Mosaic Virus/mirrored_136.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::136
+b806f5c827267bdb1523c6b74cbbb51b733439ca8b70814258144ac6262c64e5,2,Yellow Mosaic Virus/flipped_horizontal_1378.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1378
+b806f5c827267bdb1523c6b74cbbb51b733439ca8b70814258144ac6262c64e5,2,Yellow Mosaic Virus/mirrored_1378.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1378
+0adbfbaf629bbe6dc5dd2a55e9f609970c3f24497830e036e45d98e092431a9d,2,Yellow Mosaic Virus/flipped_horizontal_1405.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::1405
+0adbfbaf629bbe6dc5dd2a55e9f609970c3f24497830e036e45d98e092431a9d,2,Yellow Mosaic Virus/mirrored_1405.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::1405
+f133c3dd4c7f05f13d0124314c9aa260b0dd340bf003049556473945ec1e137c,2,Yellow Mosaic Virus/flipped_horizontal_1432.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1432
+f133c3dd4c7f05f13d0124314c9aa260b0dd340bf003049556473945ec1e137c,2,Yellow Mosaic Virus/mirrored_1432.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1432
+af5543e3829feaf7e8d550769fb686dfd45b8c3cb984a4ee4f366cfca76ebed8,2,Yellow Mosaic Virus/flipped_horizontal_1459.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1459
+af5543e3829feaf7e8d550769fb686dfd45b8c3cb984a4ee4f366cfca76ebed8,2,Yellow Mosaic Virus/mirrored_1459.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1459
+b8786b421083908eb8ff13a4891b84d5c2945cca343267e58493451fc9e85d1a,2,Yellow Mosaic Virus/flipped_horizontal_1486.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1486
+b8786b421083908eb8ff13a4891b84d5c2945cca343267e58493451fc9e85d1a,2,Yellow Mosaic Virus/mirrored_1486.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::1486
+6d2567d47f831ba413c6b405b5118083aa67d5e5eb6372ac6ba68a9c5ee77632,2,Yellow Mosaic Virus/flipped_horizontal_163.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::163
+6d2567d47f831ba413c6b405b5118083aa67d5e5eb6372ac6ba68a9c5ee77632,2,Yellow Mosaic Virus/mirrored_163.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::163
+f769cf32d77b4fa00d0f894c4b93ab4515ac9154c5cbccea15de1830c17653d0,2,Yellow Mosaic Virus/flipped_horizontal_190.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::190
+f769cf32d77b4fa00d0f894c4b93ab4515ac9154c5cbccea15de1830c17653d0,2,Yellow Mosaic Virus/mirrored_190.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::190
+a42b02dd673f967a99ef65f092dc7ffefcdc6f189d7cfae79e587cfa9f62f6c0,2,Yellow Mosaic Virus/flipped_horizontal_217.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::217
+a42b02dd673f967a99ef65f092dc7ffefcdc6f189d7cfae79e587cfa9f62f6c0,2,Yellow Mosaic Virus/mirrored_217.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::217
+5f3fa79059d231eaec49ace3773a25bf4e07014e67d9ee01128d587fa49c8a69,2,Yellow Mosaic Virus/flipped_horizontal_244.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::244
+5f3fa79059d231eaec49ace3773a25bf4e07014e67d9ee01128d587fa49c8a69,2,Yellow Mosaic Virus/mirrored_244.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::244
+cddeb816b002441cd1643b1a4d48e17a2e618469c6aec684e30573fe36e386e9,2,Yellow Mosaic Virus/flipped_horizontal_271.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::271
+cddeb816b002441cd1643b1a4d48e17a2e618469c6aec684e30573fe36e386e9,2,Yellow Mosaic Virus/mirrored_271.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::271
+3a8c3af5e2f607043b1bc65aa06f4e680871be1df837ae3ebbb7952dd0a2e941,2,Yellow Mosaic Virus/flipped_horizontal_28.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::28
+3a8c3af5e2f607043b1bc65aa06f4e680871be1df837ae3ebbb7952dd0a2e941,2,Yellow Mosaic Virus/mirrored_28.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::28
+00cf7fd798ef348e0b648901860f3b647cc29b63c67ea82f11b5ad865410dfb4,2,Yellow Mosaic Virus/flipped_horizontal_298.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::298
+00cf7fd798ef348e0b648901860f3b647cc29b63c67ea82f11b5ad865410dfb4,2,Yellow Mosaic Virus/mirrored_298.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::298
+ef24f6424878657c0d1db0e6115f8f8ee972258e32fd63601b0f2ddcaca4d1cd,2,Yellow Mosaic Virus/flipped_horizontal_325.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::325
+ef24f6424878657c0d1db0e6115f8f8ee972258e32fd63601b0f2ddcaca4d1cd,2,Yellow Mosaic Virus/mirrored_325.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::325
+ed1e1c5dbf6a0e2b20a0172ca5cef5cb81de242c271f3db5853b3dc6e42f2630,2,Yellow Mosaic Virus/flipped_horizontal_352.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::352
+ed1e1c5dbf6a0e2b20a0172ca5cef5cb81de242c271f3db5853b3dc6e42f2630,2,Yellow Mosaic Virus/mirrored_352.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::352
+dcfc5509c62631b5b2595475f4a719ceca24d4aae43db504ddddb39e6eaf8dda,2,Yellow Mosaic Virus/flipped_horizontal_379.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::379
+dcfc5509c62631b5b2595475f4a719ceca24d4aae43db504ddddb39e6eaf8dda,2,Yellow Mosaic Virus/mirrored_379.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::379
+d09e988329cc9a752830b214c2aeb113f6fd6054c589e65571b54696932c7090,2,Yellow Mosaic Virus/flipped_horizontal_406.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::406
+d09e988329cc9a752830b214c2aeb113f6fd6054c589e65571b54696932c7090,2,Yellow Mosaic Virus/mirrored_406.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::406
+a7cebe2f516b6d0cf0d58148d611ef417e6e79ed5d00d1ddf80a23752e84da0d,2,Yellow Mosaic Virus/flipped_horizontal_433.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::433
+a7cebe2f516b6d0cf0d58148d611ef417e6e79ed5d00d1ddf80a23752e84da0d,2,Yellow Mosaic Virus/mirrored_433.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::433
+a4a35884eea0297bf355f7207fa607fb37bb387eca0ee93db77a7f5a4140eb90,2,Yellow Mosaic Virus/flipped_horizontal_460.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::460
+a4a35884eea0297bf355f7207fa607fb37bb387eca0ee93db77a7f5a4140eb90,2,Yellow Mosaic Virus/mirrored_460.jpg,Yellow Mosaic Virus,test,Yellow Mosaic Virus::460
+0c2d71a570444723e38667bffdfd6b666b5def52f8fa0ad133678eafabfee6b1,2,Yellow Mosaic Virus/flipped_horizontal_487.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::487
+0c2d71a570444723e38667bffdfd6b666b5def52f8fa0ad133678eafabfee6b1,2,Yellow Mosaic Virus/mirrored_487.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::487
+bd0d0da232ede952929f94cca150cb1f3ceef63f9c93ffb3271f869ab9b3b4a8,2,Yellow Mosaic Virus/flipped_horizontal_514.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::514
+bd0d0da232ede952929f94cca150cb1f3ceef63f9c93ffb3271f869ab9b3b4a8,2,Yellow Mosaic Virus/mirrored_514.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::514
+e2a8e94179b8205a29f0955455454a17a6469e5872891b861584b2164187154d,2,Yellow Mosaic Virus/flipped_horizontal_541.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::541
+e2a8e94179b8205a29f0955455454a17a6469e5872891b861584b2164187154d,2,Yellow Mosaic Virus/mirrored_541.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::541
+e8e91ac4b747b4a40ed4331f693bc39871bc37b56497610e17c2e6e81c36b242,2,Yellow Mosaic Virus/flipped_horizontal_55.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::55
+e8e91ac4b747b4a40ed4331f693bc39871bc37b56497610e17c2e6e81c36b242,2,Yellow Mosaic Virus/mirrored_55.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::55
+18fdef7ddbe7fc3b352bb03cf3ea31b65944f4ce822f8e569e1ec73e2cc002fc,2,Yellow Mosaic Virus/flipped_horizontal_568.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::568
+18fdef7ddbe7fc3b352bb03cf3ea31b65944f4ce822f8e569e1ec73e2cc002fc,2,Yellow Mosaic Virus/mirrored_568.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::568
+f77375bc7e5c7ff59cf711550837fe5fc7c8fd74e77a05ae65cab0b313243eb1,2,Yellow Mosaic Virus/flipped_horizontal_595.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::595
+f77375bc7e5c7ff59cf711550837fe5fc7c8fd74e77a05ae65cab0b313243eb1,2,Yellow Mosaic Virus/mirrored_595.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::595
+ae1144df19e586ee70b88c0f5aee56609aa14cbd6c51a7607fd15627dca9999a,2,Yellow Mosaic Virus/flipped_horizontal_622.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::622
+ae1144df19e586ee70b88c0f5aee56609aa14cbd6c51a7607fd15627dca9999a,2,Yellow Mosaic Virus/mirrored_622.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::622
+48fe4ae4572dcf6527a5faffa715741e4d4d6370f9e88dab6c69f62d7e3bc5ce,2,Yellow Mosaic Virus/flipped_horizontal_649.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::649
+48fe4ae4572dcf6527a5faffa715741e4d4d6370f9e88dab6c69f62d7e3bc5ce,2,Yellow Mosaic Virus/mirrored_649.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::649
+2c72137c668552e7885de357b483977277036c077830dd24427177e2d1764a6b,2,Yellow Mosaic Virus/flipped_horizontal_676.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::676
+2c72137c668552e7885de357b483977277036c077830dd24427177e2d1764a6b,2,Yellow Mosaic Virus/mirrored_676.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::676
+4c27cc302de3e981ce89819dd1366753aaa554257947c73ae24b9846381150d1,2,Yellow Mosaic Virus/flipped_horizontal_703.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::703
+4c27cc302de3e981ce89819dd1366753aaa554257947c73ae24b9846381150d1,2,Yellow Mosaic Virus/mirrored_703.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::703
+a0f819b3278092f0b52d71ea19ba95b4f068edff863ff67d8e118741af5c2f8d,2,Yellow Mosaic Virus/flipped_horizontal_730.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::730
+a0f819b3278092f0b52d71ea19ba95b4f068edff863ff67d8e118741af5c2f8d,2,Yellow Mosaic Virus/mirrored_730.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::730
+665a67de18fe971112b357d262b7e5ad7e484625e6831d9ab7d32f9bf577b8ff,2,Yellow Mosaic Virus/flipped_horizontal_757.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::757
+665a67de18fe971112b357d262b7e5ad7e484625e6831d9ab7d32f9bf577b8ff,2,Yellow Mosaic Virus/mirrored_757.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::757
+e9a5d086ac4dc978a97438251e6cf9b3ac7e2aa79a42a348036683e5eb7fc6f8,2,Yellow Mosaic Virus/flipped_horizontal_784.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::784
+e9a5d086ac4dc978a97438251e6cf9b3ac7e2aa79a42a348036683e5eb7fc6f8,2,Yellow Mosaic Virus/mirrored_784.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::784
+027771b9a608032003ae202e188563e5dca3bfd6103812699a907e8de1f24d09,2,Yellow Mosaic Virus/flipped_horizontal_811.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::811
+027771b9a608032003ae202e188563e5dca3bfd6103812699a907e8de1f24d09,2,Yellow Mosaic Virus/mirrored_811.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::811
+9bf8ad8d11168067aa132308b3b9ab98c9dc5fc36d0b08c38e917505b82b4372,2,Yellow Mosaic Virus/flipped_horizontal_82.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::82
+9bf8ad8d11168067aa132308b3b9ab98c9dc5fc36d0b08c38e917505b82b4372,2,Yellow Mosaic Virus/mirrored_82.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::82
+b547ae4c4d398cc1ac48cc8d8efad60669c9b06183a097a78b3c4a3c497e83c7,2,Yellow Mosaic Virus/flipped_horizontal_838.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::838
+b547ae4c4d398cc1ac48cc8d8efad60669c9b06183a097a78b3c4a3c497e83c7,2,Yellow Mosaic Virus/mirrored_838.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::838
+ed9436c425914f5928ce830fd273b7cf53805bdff1b6bd5bf73029f3b7c4d5b5,2,Yellow Mosaic Virus/flipped_horizontal_865.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::865
+ed9436c425914f5928ce830fd273b7cf53805bdff1b6bd5bf73029f3b7c4d5b5,2,Yellow Mosaic Virus/mirrored_865.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::865
+4c5641889b96c2ac6a18cd33de47ae60cdea6d2863c06058ac0c6ab70a50b7f4,2,Yellow Mosaic Virus/flipped_horizontal_892.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::892
+4c5641889b96c2ac6a18cd33de47ae60cdea6d2863c06058ac0c6ab70a50b7f4,2,Yellow Mosaic Virus/mirrored_892.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::892
+2612d95532216b1c50ef1e111c638aa07ab4d0f012f9977b39ead6d582c69ca5,2,Yellow Mosaic Virus/flipped_horizontal_919.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::919
+2612d95532216b1c50ef1e111c638aa07ab4d0f012f9977b39ead6d582c69ca5,2,Yellow Mosaic Virus/mirrored_919.jpg,Yellow Mosaic Virus,val,Yellow Mosaic Virus::919
+01bc3c000180a845c69f29d8d66ea96e7d0720bccc9c2abef15d9abe9b140a2e,2,Yellow Mosaic Virus/flipped_horizontal_946.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::946
+01bc3c000180a845c69f29d8d66ea96e7d0720bccc9c2abef15d9abe9b140a2e,2,Yellow Mosaic Virus/mirrored_946.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::946
+09733a9e310e4341d8af29605720f90b00843f5840f45c9e7d57683d36685efd,2,Yellow Mosaic Virus/flipped_horizontal_973.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::973
+09733a9e310e4341d8af29605720f90b00843f5840f45c9e7d57683d36685efd,2,Yellow Mosaic Virus/mirrored_973.jpg,Yellow Mosaic Virus,train,Yellow Mosaic Virus::973

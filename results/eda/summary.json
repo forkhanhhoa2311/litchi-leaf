@@ -1,0 +1,164 @@
+{
+  "seed": 42,
+  "dataset_dir": "data/raw",
+  "found_class_dirs": [
+    "Black Spot",
+    "Healthy Leaf",
+    "Insect Chewing Damage",
+    "Leaf Blight Disease",
+    "Red Rust Disease",
+    "Yellow Mosaic Virus"
+  ],
+  "missing_classes": [],
+  "extra_dirs": [],
+  "total_files": 6311,
+  "ok_files": 6311,
+  "corrupt_files": 0,
+  "unsupported_ext_files": [],
+  "extensions": {
+    ".jpg": 6311
+  },
+  "formats": {
+    "JPEG": 6311
+  },
+  "color_modes": {
+    "RGB": 6311
+  },
+  "top_sizes": {
+    "638x480": 4412,
+    "480x638": 1899
+  },
+  "file_size_kb": {
+    "min": 318.65,
+    "median": 335.26,
+    "mean": 335.9,
+    "max": 354.41
+  },
+  "filename_patterns_top10": {
+    "IMG<N>": 6144,
+    "IMG<N>_<N>": 155,
+    ".trashed-<N>-IMG<N>": 8,
+    "IMG<N>_BURST<N>_COVER": 3,
+    "IMG<N> - Copy": 1
+  },
+  "filenames_with_date_pattern": 6311,
+  "exif_present_count": 6311,
+  "exif_camera_models_top5": {
+    "OPPO\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 OPPO A17\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000": 6311
+  },
+  "exif_date_range": [
+    "2025:04:28 12:16:32",
+    "2025:07:12 14:27:39"
+  ],
+  "thresholds": {
+    "blur_laplacian_non_bg_warn": 45.0,
+    "brightness_low_warn": 50.0,
+    "brightness_high_warn": 220.0,
+    "low_res_min_side_warn": 224,
+    "phash_near_dup_threshold": 6
+  },
+  "exact_sha256_duplicate_groups": 0,
+  "exact_sha256_duplicate_files": 0,
+  "exact_sha256_cross_class_groups": 0,
+  "near_dup_pairs_total": 31686,
+  "near_dup_same_class_pairs": 21408,
+  "cross_class_conflict_pairs_total": 10278,
+  "per_class": [
+    {
+      "label_idx": 0,
+      "label": "Black Spot",
+      "label_vi": "Đốm đen",
+      "total_files": 1045,
+      "ok_files": 1045,
+      "corrupt_or_bad": 0,
+      "unique_sha256": 1045,
+      "low_sharpness_warn": 1,
+      "too_dark_warn": 0,
+      "too_bright_warn": 0,
+      "low_res_warn": 0,
+      "mean_bg_ratio": 0.8328,
+      "mean_blur_non_bg": 765.39,
+      "mean_brightness": 194.36
+    },
+    {
+      "label_idx": 1,
+      "label": "Healthy Leaf",
+      "label_vi": "Lá khỏe",
+      "total_files": 988,
+      "ok_files": 988,
+      "corrupt_or_bad": 0,
+      "unique_sha256": 988,
+      "low_sharpness_warn": 0,
+      "too_dark_warn": 0,
+      "too_bright_warn": 0,
+      "low_res_warn": 0,
+      "mean_bg_ratio": 0.7967,
+      "mean_blur_non_bg": 706.18,
+      "mean_brightness": 189.62
+    },
+    {
+      "label_idx": 2,
+      "label": "Insect Chewing Damage",
+      "label_vi": "Lá bị côn trùng cắn",
+      "total_files": 1160,
+      "ok_files": 1160,
+      "corrupt_or_bad": 0,
+      "unique_sha256": 1160,
+      "low_sharpness_warn": 0,
+      "too_dark_warn": 0,
+      "too_bright_warn": 0,
+      "low_res_warn": 0,
+      "mean_bg_ratio": 0.8104,
+      "mean_blur_non_bg": 616.95,
+      "mean_brightness": 189.93
+    },
+    {
+      "label_idx": 3,
+      "label": "Leaf Blight Disease",
+      "label_vi": "Bệnh cháy lá",
+      "total_files": 965,
+      "ok_files": 965,
+      "corrupt_or_bad": 0,
+      "unique_sha256": 965,
+      "low_sharpness_warn": 1,
+      "too_dark_warn": 0,
+      "too_bright_warn": 0,
+      "low_res_warn": 0,
+      "mean_bg_ratio": 0.8044,
+      "mean_blur_non_bg": 433.79,
+      "mean_brightness": 186.92
+    },
+    {
+      "label_idx": 4,
+      "label": "Red Rust Disease",
+      "label_vi": "Bệnh rỉ sắt đỏ",
+      "total_files": 1079,
+      "ok_files": 1079,
+      "corrupt_or_bad": 0,
+      "unique_sha256": 1079,
+      "low_sharpness_warn": 0,
+      "too_dark_warn": 0,
+      "too_bright_warn": 0,
+      "low_res_warn": 0,
+      "mean_bg_ratio": 0.7885,
+      "mean_blur_non_bg": 724.93,
+      "mean_brightness": 185.18
+    },
+    {
+      "label_idx": 5,
+      "label": "Yellow Mosaic Virus",
+      "label_vi": "Bệnh khảm vàng",
+      "total_files": 1074,
+      "ok_files": 1074,
+      "corrupt_or_bad": 0,
+      "unique_sha256": 1074,
+      "low_sharpness_warn": 0,
+      "too_dark_warn": 0,
+      "too_bright_warn": 0,
+      "low_res_warn": 0,
+      "mean_bg_ratio": 0.8682,
+      "mean_blur_non_bg": 585.07,
+      "mean_brightness": 196.74
+    }
+  ]
+}

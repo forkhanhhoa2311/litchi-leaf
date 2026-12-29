@@ -1,177 +1,167 @@
-# Nhận diện và Phân loại Bệnh trên Lá Cây Vải (Litchi Leaf Disease)
+# Phát hiện và phân loại bệnh trên lá cây vải
 
-Đề tài nghiên cứu và xây dựng hệ thống nhận diện, phân loại 6 trạng thái bệnh trên lá cây vải sử dụng **ConvNeXt V2 kết hợp Transfer Learning** và đối chiếu thực nghiệm với **CNN Baseline** huấn luyện từ đầu trên PyTorch.
+## 1. Giới thiệu đề tài
 
----
+Đề tài nghiên cứu ứng dụng Deep Learning trong phát hiện và phân loại bệnh trên lá cây vải thông qua hình ảnh, hỗ trợ nhận biết tình trạng bệnh và phục vụ chăm sóc cây trồng.
 
-## 1. Mục tiêu đề tài
+Nghiên cứu tập trung xây dựng, đánh giá và so sánh hai mô hình CNN Baseline và ConvNeXt V2 kết hợp Transfer Learning.
 
-1. Xây dựng quy trình kiểm toán dữ liệu và loại bỏ **Data Leakage** (trùng lặp tuyệt đối SHA-256 và tương đồng gần pHash/dHash theo nhóm ảnh nguồn).
-2. Thực nghiệm so sánh công bằng giữa hai hướng tiếp cận:
-   - **Mô hình 1 — CNN Baseline**: Mạng CNN 4 blocks huấn luyện từ đầu (`from scratch`) để làm điểm chuẩn đối chiếu.
-   - **Mô hình 2 — ConvNeXt V2 + Transfer Learning**: Mô hình `convnextv2_tiny.fcmae_ft_in1k` huấn luyện 2 giai đoạn (*Feature Extraction* $\rightarrow$ *Fine-tuning*).
-3. Đánh giá định lượng đa chỉ số (Accuracy, Precision, Recall, Macro/Weighted F1-score, Confusion Matrix, thời gian huấn luyện, độ trễ suy luận, VRAM và kích thước mô hình).
-4. Xây dựng giao diện web **Gradio** (`app.py`) cho phép người dùng tải ảnh lá vải lên để dự đoán bệnh, đối chiếu hai mô hình, hỗ trợ Test-Time Augmentation (TTA), thu hẹp vùng trung tâm và cảnh báo độ tin cậy thấp.
+## 2. Mục tiêu nghiên cứu
 
----
+- Xây dựng bộ dữ liệu có chất lượng phục vụ huấn luyện.
+- Kiểm soát hiện tượng rò rỉ dữ liệu (Data Leakage).
+- Xây dựng mô hình CNN Baseline từ đầu.
+- Áp dụng Transfer Learning với ConvNeXt V2.
+- So sánh hiệu quả của hai mô hình.
+- Đánh giá khả năng tổng quát hóa trên hình ảnh thực tế.
+- Nghiên cứu khả năng nhận diện và từ chối ảnh không phải lá vải.
+- Xây dựng ứng dụng Web hỗ trợ người dùng tải ảnh và dự đoán bệnh.
 
-## 2. Bộ dữ liệu & Kiểm toán Data Leakage
+## 3. Bộ dữ liệu
 
-### 2.1. Thông tin bộ dữ liệu gốc (`data/source/`)
-Tổng cộng **9.000 ảnh** `.jpg` (hệ màu `RGB`, kích thước `480×638` và `638×480`, 0 ảnh lỗi) thuộc **6 lớp** (mỗi lớp **1.500 ảnh**):
+Sử dụng dữ liệu ảnh gốc từ bộ dữ liệu BDLitchi, gồm 6.311 ảnh thuộc 6 lớp.
 
-| ID | Nhãn tiếng Anh | Nhãn tiếng Việt | Số ảnh gốc |
-| :-: | :--- | :--- | :---: |
-| 0 | `Black Spot` | Đốm đen | 1.500 |
-| 1 | `Healthy Leaf` | Lá khỏe | 1.500 |
-| 2 | `Insect Chewing Damage` | Lá bị côn trùng cắn | 1.500 |
-| 3 | `Leaf Blight Disease` | Bệnh cháy lá | 1.500 |
-| 4 | `Red Rust Disease` | Bệnh rỉ sắt đỏ | 1.500 |
-| 5 | `Yellow Mosaic Virus` | Bệnh khảm vàng | 1.500 |
+| ID | Lớp | Tên tiếng Việt | Số ảnh |
+|---|---|---|---:|
+| 0 | Black Spot | Đốm đen | 1045 |
+| 1 | Healthy Leaf | Lá khỏe | 988 |
+| 2 | Insect Chewing Damage | Lá bị côn trùng cắn | 1160 |
+| 3 | Leaf Blight Disease | Bệnh cháy lá | 965 |
+| 4 | Red Rust Disease | Bệnh rỉ sắt đỏ | 1079 |
+| 5 | Yellow Mosaic Virus | Bệnh khảm vàng | 1074 |
+| | **Tổng cộng** | | **6311** |
 
-### 2.2. Kết quả kiểm toán Data Leakage trên `split.csv` cũ
-Qua kiểm tra bằng `scripts/analyze_data.py` và `scripts/check_leakage.py` (`results/data_audit/leakage_report.json`):
-- **Trùng lặp tuyệt đối (SHA-256)**: Phát hiện **336 nhóm** (`672` tệp) trùng SHA-256 từng byte (cặp `flipped_horizontal_<id>.jpg` và `mirrored_<id>.jpg`).
-- **Rò rỉ tương đồng giữa các tập (pHash/dHash)**: Trên `split.csv` cũ (`6.168 train / 1.248 val / 1.248 test`), tại ngưỡng `pHash <= 6`, có **113.330 cặp** nghi ngờ chéo tập (`973/1.248` ảnh validation — 77,96%, và `987/1.248` ảnh test — 79,09% có ảnh tương đồng cao trong `train`). Nhiều `group_id` khác nhau có `phash_dist = 0` và `dhash_dist = 0`.
+## 4. Mô hình nghiên cứu
 
-### 2.3. Bộ chia sạch `data/splits/split_clean.csv`
-Bằng `scripts/prepare_clean_split.py`, dữ liệu được loại bỏ 336 bản sao trùng SHA-256 (còn **8.664 ảnh duy nhất**) và gom nhóm theo thành phần liên thông (*Connected Components*) dựa trên đại diện `source_id` (`pHash <= 2` và `dHash <= 4`):
+### CNN Baseline
 
-| Nhãn | Nhóm sạch | Train | Validation | Test | Tổng |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| `Black Spot` | 28 | 1.028 | 208 | 208 | 1.444 |
-| `Healthy Leaf` | 18 | 1.106 | 234 | 104 | 1.444 |
-| `Insect Chewing Damage` | 18 | 1.040 | 274 | 130 | 1.444 |
-| `Leaf Blight Disease` | 31 | 1.066 | 156 | 222 | 1.444 |
-| `Red Rust Disease` | 27 | 898 | 234 | 312 | 1.444 |
-| `Yellow Mosaic Virus` | 56 | 1.040 | 208 | 196 | 1.444 |
-| **Tổng cộng** | **178** | **6.178** | **1.314** | **1.172** | **8.664** |
+- Xây dựng mạng nơ-ron tích chập từ đầu.
+- Trích xuất đặc trưng hình ảnh thông qua các lớp Convolution.
+- Sử dụng làm mô hình cơ sở để so sánh.
 
----
+### ConvNeXt V2 + Transfer Learning
 
-## 3. Kiến trúc Hai Mô hình
+- Sử dụng kiến trúc ConvNeXt V2 Tiny.
+- Tận dụng trọng số đã được huấn luyện trước.
+- Áp dụng Feature Extraction và Fine-tuning.
+- Điều chỉnh lớp phân loại đầu ra phù hợp với 6 lớp dữ liệu.
 
-- **Mô hình 1 — CNN Baseline (`src/cnn_baseline.py`)**:
-  - Input RGB `224 × 224` $\rightarrow$ 4 Convolution Blocks (`32 → 64 → 128 → 256`, mỗi block gồm `Conv2d(3×3) → BatchNorm2d → ReLU → MaxPool2d(2×2)`) $\rightarrow$ `AdaptiveAvgPool2d(1×1)` $\rightarrow$ `Dropout(0.3)` $\rightarrow$ `Linear(256, 6)`.
-  - Tổng tham số: **390.438** (huấn luyện từ đầu, không dùng pretrained weights).
-- **Mô hình 2 — ConvNeXt V2 Tiny + Transfer Learning (`src/model.py`)**:
-  - Kiến trúc `convnextv2_tiny.fcmae_ft_in1k` từ thư viện `timm` (**27.871.110** tham số).
-  - Huấn luyện 2 giai đoạn:
-    1. **Feature Extraction**: Đóng băng backbone, chỉ huấn luyện classifier (`lr = 1e-3`).
-    2. **Fine-tuning**: Mở khóa 1–2 stage cuối + classifier với differential learning rate (`backbone_lr = 1e-5` / `2e-5`, `head_lr = 1e-4`).
+## 5. Quy trình nghiên cứu
 
----
+1. Thu thập dữ liệu.
+2. Phân tích khám phá dữ liệu (EDA).
+3. Kiểm tra và làm sạch dữ liệu.
+4. Phân nhóm ứng viên mẫu lá.
+5. Kiểm duyệt và gán nhãn bán tự động.
+6. Kiểm soát Data Leakage.
+7. Chia tập Train, Validation và Test.
+8. Tiền xử lý và Data Augmentation.
+9. Huấn luyện mô hình.
+10. Đánh giá và so sánh kết quả.
+11. Kiểm thử trên dữ liệu thực tế.
+12. Triển khai ứng dụng Web.
 
-## 4. Cấu trúc Thư mục Dự án
+## 6. Kết quả phân tích dữ liệu ban đầu
 
-```text
-litchi-leaf/
-├── app.py                        # Giao diện web Gradio (upload ảnh, TTA, crop trung tâm, cảnh báo)
-├── check_model.py                # Script kiểm tra nhanh checkpoint V1 trên GPU
-├── requirements-lock.txt         # Danh sách phiên bản thư viện đã khóa
-├── .env.example                  # Mẫu biến môi trường (PLANTNET_API_KEY)
-├── data/
-│   ├── annotations.csv           # Metadata 9.000 ảnh gốc
-│   └── splits/
-│       ├── split.csv             # Split gốc (giữ nguyên tham chiếu)
-│       └── split_clean.csv       # Split sạch chống Data Leakage
-├── notebooks/
-│   └── project.py                # Mã nguồn Colab gốc (tham khảo)
-├── results/                      # Báo cáo JSON/CSV và biểu đồ PNG (confusion matrix, curves)
-├── scripts/
-│   ├── analyze_data.py           # Thống kê ảnh, kích thước, phân bố lớp
-│   ├── check_leakage.py          # Kiểm toán SHA-256 và pHash/dHash
-│   ├── prepare_clean_split.py    # Sinh split_clean.csv theo nhóm nguồn sạch
-│   ├── run_cnn_baseline.py       # Huấn luyện & đánh giá CNN Baseline
-│   ├── run_convnextv2_tl.py      # Huấn luyện & đánh giá ConvNeXt V2 TL (2 giai đoạn)
-│   └── compare_models.py         # Tổng hợp bảng so sánh & vẽ biểu đồ
-├── src/
-│   ├── config.py                 # Đường dẫn tương đối, hằng số nhãn bắt buộc (0..5)
-│   ├── dataset.py                # LitchiDataset, preprocessing V1 & augmentation tập train
-│   ├── model.py                  # Khởi tạo, nạp checkpoint, đóng băng/mở khóa stage
-│   ├── cnn_baseline.py           # Kiến trúc BaselineCNN
-│   ├── trainer.py                # Engine train/val (AMP FP16, seed, early stopping, CSV log)
-│   └── evaluator.py              # Đánh giá test set, đo latency/VRAM/size, vẽ Confusion Matrix
-└── tests/                        # Unit tests kiểm tra config, transform, model và AMP
-```
+- Tổng số ảnh: 6.311.
+- Số lớp: 6.
+- Số ảnh lỗi hoặc không đọc được: 0.
+- Số phiên chụp: 59.
+- Số ảnh cần kiểm duyệt chất lượng: 14.
+- Số cặp tương đồng mạnh khác lớp: 319.
+- Số cặp tương đồng mạnh cùng lớp liên phiên: 1.714.
+- Số cặp ưu tiên kiểm duyệt: 499.
 
-*(Lưu ý: `data/source/`, `checkpoints/`, `.venv/`, `.env` và tệp `*.pth` được loại trừ khỏi Git qua `.gitignore`.)*
+Các cặp tương đồng được xem là ứng viên cần kiểm tra, chưa phải kết luận về ảnh trùng lặp hoặc sai nhãn.
 
----
+## 7. Công cụ và công nghệ
 
-## 5. Hướng dẫn Cài đặt & Khởi chạy
+| Công nghệ | Mục đích |
+|---|---|
+| Python | Ngôn ngữ lập trình |
+| PyTorch | Xây dựng và huấn luyện mô hình |
+| timm | Sử dụng ConvNeXt V2 |
+| OpenCV | Xử lý hình ảnh |
+| Pillow | Đọc và biến đổi ảnh |
+| Pandas | Quản lý dữ liệu và nhãn |
+| NumPy | Tính toán dữ liệu |
+| Matplotlib | Trực quan hóa |
+| ImageHash | Phân tích tương đồng ảnh |
+| Gradio | Xây dựng giao diện kiểm duyệt |
+| CUDA | Tăng tốc tính toán bằng GPU |
+| Git/GitHub | Quản lý mã nguồn |
 
-### 5.1. Yêu cầu môi trường
-- Python `3.13+`, CUDA `12.6` (đã kiểm thử trên Windows, GPU `NVIDIA Quadro RTX 3000 6 GB`).
+## 8. Môi trường thực nghiệm
 
-### 5.2. Cài đặt thư viện
+- Hệ điều hành: Windows.
+- IDE: Antigravity.
+- Python: 3.13.
+- GPU: NVIDIA Quadro RTX 3000 (6GB VRAM).
+- Framework: PyTorch hỗ trợ CUDA.
+
+## 9. Hướng dẫn sử dụng
+
+### Cài đặt môi trường
+
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\activate
+.\.venv\Scripts\Activate.ps1
 pip install -r requirements-lock.txt
 ```
-*(Nếu cần biến môi trường API sau này, sao chép `.env.example` thành `.env` và điền key tương ứng.)*
 
-### 5.3. Chuẩn bị dữ liệu & trọng số
-- Đặt 6 thư mục ảnh gốc vào `data/source/<Ten_Lop>/`.
-- Nếu chưa có trọng số, chạy huấn luyện trên `split_clean.csv`:
+### Phân tích dữ liệu
+
 ```powershell
-.\.venv\Scripts\python.exe scripts\run_cnn_baseline.py
-.\.venv\Scripts\python.exe scripts\run_convnextv2_tl.py
-.\.venv\Scripts\python.exe scripts\compare_models.py
+python scripts/eda.py
 ```
 
-### 5.4. Chạy kiểm thử đơn vị & Khởi chạy Web Demo
+### Làm sạch dữ liệu
+
 ```powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe app.py
+python scripts/clean_data.py
 ```
-Truy cập địa chỉ local hiển thị trên terminal (mặc định `http://127.0.0.1:7860`).
 
----
+### Chuẩn bị dữ liệu kiểm duyệt
 
-## 6. Kết quả Thực nghiệm (Trên `split_clean.csv`, `1.172` ảnh test)
+```powershell
+python scripts/prepare_annotation.py
+```
 
-### 6.1. Đợt 1 — Baseline Augmentation (`results/comparison/model_comparison.csv`)
+### Khởi chạy công cụ kiểm duyệt
 
-| Chỉ số | CNN Baseline | ConvNeXt V2 Tiny + TL |
-| :--- | :---: | :---: |
-| **Test Accuracy** | `99.83%` (`1.170/1.172`) | **`100.00%`** (`1.172/1.172`) |
-| **Macro F1-score** | `0.9982` | **`1.0000`** |
-| **Weighted F1-score** | `0.9983` | **`1.0000`** |
-| **Tổng tham số** | **390.438** | 27.871.110 (S2 trainable: 15.491.334) |
-| **Kích thước file (MB)** | **1.50 MB** | 106.38 MB |
-| **Thời gian huấn luyện** | **1.478,07s** (17 epochs, best: 9) | 2.270,14s (10 + 15 epochs, best: S1:10, S2:14) |
-| **Peak VRAM huấn luyện** | **661.99 MB** | 800.25 MB |
-| **Inference (`bs=1` / `bs=32`)** | **1.05 ms** / **0.50 ms** | 11.42 ms / 4.58 ms |
+```powershell
+python annotation_app.py
+```
 
-### 6.2. Đợt 2 — Nâng cấp Augmentation (`_aug`: `RandomResizedCrop`, `ColorJitter(0.35)`, `RandomErasing`, `label_smoothing=0.1`)
+Truy cập: http://127.0.0.1:7861
 
-| Chỉ số | CNN Baseline (`_aug`) | ConvNeXt V2 Tiny + TL (`_aug`) |
-| :--- | :---: | :---: |
-| **Test Accuracy** | **`100.00%`** (`1.172/1.172`) | **`100.00%`** (`1.172/1.172`) |
-| **Macro / Weighted F1** | **`1.0000`** | **`1.0000`** |
-| **Kích thước file (MB)** | **1.50 MB** | 106.38 MB |
-| **Eval Peak VRAM** | **507.50 MB** | 1004.50 MB |
-| **Inference (`bs=1` / `bs=32`)** | **2.87 ms** / **4.27 ms** | 12.15 ms / 4.58 ms |
+### Chạy kiểm thử
 
-- **Hiệu quả của `label_smoothing=0.1` + Augmentation mạnh**: Kiểm thử trên ảnh kết cấu mô phỏng lệch điều kiện ánh sáng cho thấy biên độ logits cực đoan của CNN Baseline giảm khoảng 10× (từ `[-83.23, +52.85]` / `100.00%` ảo xuống `[-9.45, +5.89]` / `67.85%`).
+```powershell
+python -m unittest discover -s tests -v
+```
 
----
+## 10. Tiến độ thực hiện
 
-## 7. Trạng thái Hoàn thành, Hạn chế & Hướng Phát triển
+- [x] Thu thập dữ liệu.
+- [x] Thiết lập môi trường GPU.
+- [x] Phân tích EDA.
+- [x] Làm sạch sơ bộ.
+- [x] Phân nhóm ứng viên mẫu lá.
+- [x] Kiểm toán tương đồng liên phiên.
+- [x] Xây dựng công cụ kiểm duyệt.
+- [ ] Hoàn thiện chức năng gán nhãn.
+- [ ] Kiểm duyệt và hoàn thiện dữ liệu.
+- [ ] Chia tập dữ liệu.
+- [ ] Tiền xử lý và Augmentation.
+- [ ] Huấn luyện CNN Baseline.
+- [ ] Huấn luyện ConvNeXt V2.
+- [ ] Đánh giá và so sánh mô hình.
+- [ ] Kiểm thử trên dữ liệu thực tế.
+- [ ] Triển khai ứng dụng Web.
 
-### Đã hoàn thành
-- Kiểm toán toàn bộ 9.000 ảnh, phát hiện và xử lý Data Leakage bằng `split_clean.csv`.
-- Chuẩn hóa mã nguồn tách biệt (`src/`, `scripts/`, `tests/`), chạy ổn định với AMP FP16 trên GPU 6 GB.
-- Huấn luyện, đánh giá và xuất biểu đồ so sánh đầy đủ cho cả CNN Baseline và ConvNeXt V2 Tiny + Transfer Learning.
-- Xây dựng giao diện Gradio `app.py` tích hợp TTA, thu hẹp vùng trung tâm và cảnh báo độ tin cậy thấp (`< 65%`).
+## 11. Lưu ý
 
-### Hạn chế hiện tại
-- **Domain Shift (Nền phòng lab vs Thực địa)**: Tập dữ liệu gốc chỉ có `18–56` nhóm lá đơn/lớp đặt trên nền trắng sáng (`13,5%–39,1%` pixel trắng). Khi đưa ảnh chụp cả cành nhiều lá ngoài trời hoặc ánh sáng phức tạp, cả hai mô hình vẫn dễ bị nhiễu bởi nền và các lá chồng lấn.
-- **Chưa có bộ lọc loài / OOD hoàn chỉnh trong `app.py`**: Ảnh ngoài loài vải (ví dụ lá hoa hồng) mới được cảnh báo dựa trên ngưỡng xác suất thấp, chưa tích hợp lại Pl@ntNet API hoặc bộ tách từng lá.
+Dự án đang trong quá trình nghiên cứu và phát triển. Dữ liệu nguồn, môi trường ảo, thông tin bảo mật và trọng số mô hình không được lưu trực tiếp trong repository.
 
-### Hướng phát triển tiếp theo
-1. Thu thập **External Test Set** ảnh thực tế ngoài vườn và bổ sung ảnh thực địa (hoặc áp dụng *Background Replacement* tách nền trắng ghép lên nền tự nhiên) vào tập `train`.
-2. Tích hợp bộ phát hiện lá đơn (Object Detection / Leaf Gate) trước bước phân loại để xử lý ảnh chụp cả cành cây ngoài trời.
-3. Tích hợp lại `src/species.py` (Pl@ntNet API qua `.env`) và ngưỡng Energy/Entropy OOD vào `app.py`.
+Các kết quả đánh giá mô hình sẽ được cập nhật sau khi hoàn thành quá trình kiểm duyệt dữ liệu, chia tập và huấn luyện.

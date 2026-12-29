@@ -1,0 +1,7 @@
+﻿label_idx,label,label_vi,total_files,ok_files,corrupt_or_bad,unique_sha256,low_sharpness_warn,too_dark_warn,too_bright_warn,low_res_warn,mean_bg_ratio,mean_blur_non_bg,mean_brightness
+0,Black Spot,Đốm đen,1045,1045,0,1045,1,0,0,0,0.8328,765.39,194.36
+1,Healthy Leaf,Lá khỏe,988,988,0,988,0,0,0,0,0.7967,706.18,189.62
+2,Insect Chewing Damage,Lá bị côn trùng cắn,1160,1160,0,1160,0,0,0,0,0.8104,616.95,189.93
+3,Leaf Blight Disease,Bệnh cháy lá,965,965,0,965,1,0,0,0,0.8044,433.79,186.92
+4,Red Rust Disease,Bệnh rỉ sắt đỏ,1079,1079,0,1079,0,0,0,0,0.7885,724.93,185.18
+5,Yellow Mosaic Virus,Bệnh khảm vàng,1074,1074,0,1074,0,0,0,0,0.8682,585.07,196.74

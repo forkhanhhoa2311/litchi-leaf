@@ -1,0 +1,15 @@
+﻿image_id,image_path,label,capture_time,blur_non_bg,warning_reason,proposed_action,note
+BDL_00246,Black Spot/IMG20250601113141_BURST001_COVER.jpg,Black Spot,2025-06-01 11:31:41,591.39,ABNORMAL_NAME_BURST,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_00870,Black Spot/IMG20250601125846.jpg,Black Spot,2025-06-01 12:58:46,16.05,LOW_SHARPNESS,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_01046,Healthy Leaf/.trashed-1748773208-IMG20250502162001.jpg,Healthy Leaf,2025-05-02 16:20:01,370.37,ABNORMAL_NAME_TRASHED,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_02034,Insect Chewing Damage/.trashed-1748413823-IMG20250428123011.jpg,Insect Chewing Damage,2025-04-28 12:30:11,133.94,ABNORMAL_NAME_TRASHED,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_02035,Insect Chewing Damage/.trashed-1748413824-IMG20250428123009.jpg,Insect Chewing Damage,2025-04-28 12:30:09,379.25,ABNORMAL_NAME_TRASHED,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_02036,Insect Chewing Damage/.trashed-1748414043-IMG20250428123356.jpg,Insect Chewing Damage,2025-04-28 12:33:56,50.17,ABNORMAL_NAME_TRASHED,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_02244,Insect Chewing Damage/IMG20250428123510 - Copy.jpg,Insect Chewing Damage,2025-04-28 12:35:10,532.06,ABNORMAL_NAME_COPY,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_03520,Leaf Blight Disease/IMG20250501173537_BURST001_COVER.jpg,Leaf Blight Disease,2025-05-01 17:35:37,67.8,ABNORMAL_NAME_BURST,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_03975,Leaf Blight Disease/IMG20250501175352.jpg,Leaf Blight Disease,2025-05-01 17:53:52,30.84,LOW_SHARPNESS,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_05238,Yellow Mosaic Virus/.trashed-1754893485-IMG20250712122437.jpg,Yellow Mosaic Virus,2025-07-12 12:24:37,560.7,ABNORMAL_NAME_TRASHED,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_05239,Yellow Mosaic Virus/.trashed-1754896830-IMG20250712131949.jpg,Yellow Mosaic Virus,2025-07-12 13:19:49,78.7,ABNORMAL_NAME_TRASHED,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_05240,Yellow Mosaic Virus/.trashed-1754897586-IMG20250712133256.jpg,Yellow Mosaic Virus,2025-07-12 13:32:56,370.76,ABNORMAL_NAME_TRASHED,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_05241,Yellow Mosaic Virus/.trashed-1754900377-IMG20250712141931.jpg,Yellow Mosaic Virus,2025-07-12 14:19:31,68.42,ABNORMAL_NAME_TRASHED,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.
+BDL_05317,Yellow Mosaic Virus/IMG20250712122510_BURST001_COVER.jpg,Yellow Mosaic Virus,2025-07-12 12:25:10,459.65,ABNORMAL_NAME_BURST,REVIEW,Chưa loại vật lý; chờ duyệt thủ công.

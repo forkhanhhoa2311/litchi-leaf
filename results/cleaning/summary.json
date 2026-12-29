@@ -1,0 +1,65 @@
+{
+  "total_images": 6311,
+  "missing_on_disk": 0,
+  "decoded_pixel_sha256_dup_groups": 0,
+  "decoded_pixel_sha256_dup_images": 0,
+  "timestamp_sources": {
+    "EXIF_DateTimeOriginal": 6311
+  },
+  "unreliable_leaf_masks": 0,
+  "quality_review_flagged_count": 14,
+  "total_sessions_60s": 59,
+  "capture_days_count": 6,
+  "time_window_analysis": {
+    "5s": {
+      "num_groups": 1284,
+      "median_size": 3.0,
+      "mean_size": 4.92,
+      "max_size": 74,
+      "singleton_groups": 416,
+      "mixed_class_groups": 0
+    },
+    "10s": {
+      "num_groups": 521,
+      "median_size": 6.0,
+      "mean_size": 12.11,
+      "max_size": 179,
+      "singleton_groups": 72,
+      "mixed_class_groups": 0
+    },
+    "15s": {
+      "num_groups": 318,
+      "median_size": 9.0,
+      "mean_size": 19.85,
+      "max_size": 179,
+      "singleton_groups": 23,
+      "mixed_class_groups": 0
+    },
+    "30s": {
+      "num_groups": 148,
+      "median_size": 25.0,
+      "mean_size": 42.64,
+      "max_size": 188,
+      "singleton_groups": 3,
+      "mixed_class_groups": 0
+    },
+    "60s": {
+      "num_groups": 59,
+      "median_size": 73.0,
+      "mean_size": 106.97,
+      "max_size": 393,
+      "singleton_groups": 0,
+      "mixed_class_groups": 0
+    }
+  },
+  "candidate_pairs_within_30s_low_conf_skipped": 38045,
+  "specimen_candidates_saved": 19094,
+  "high_confidence_candidates": 16106,
+  "needs_review_candidates": 2988,
+  "cross_class_review_pairs": 0,
+  "candidate_specimen_ids_total": 4385,
+  "manifest_status_counts": {
+    "PENDING": 4645,
+    "NEEDS_REVIEW": 1666
+  }
+}

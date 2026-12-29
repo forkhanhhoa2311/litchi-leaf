@@ -229,6 +229,7 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 data/source/
+data/raw/
 checkpoints/
 results/data_audit/suspicious_cross_split_pairs.csv
 *.pth
@@ -240,3 +241,20 @@ results/data_audit/suspicious_cross_split_pairs.csv
 *.ckpt
 *.safetensors
 secrets.toml
+
+# Generated datasets
+data/processed/
+data/external_test/
+
+# Large intermediate analysis files
+results/eda/near_duplicates.csv
+results/cleaning/specimen_candidates.csv
+
+# Local annotation history
+results/annotation/annotation_history.jsonl
+
+# Temporary files
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store

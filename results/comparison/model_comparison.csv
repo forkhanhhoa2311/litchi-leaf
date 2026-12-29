@@ -1,3 +1,0 @@
-﻿model_label,num_samples,accuracy,precision_macro,recall_macro,macro_f1,precision_weighted,recall_weighted,weighted_f1,total_params,trainable_params,model_size_mb,eval_peak_vram_mb,inference_ms_per_image_bs1,inference_ms_per_image_bs32,training_time_sec,epochs_ran,best_epoch,peak_training_vram_mb
-CNN Baseline (From Scratch),1172,0.998294,0.998455,0.997868,0.998156,0.998301,0.998294,0.998293,390438,390438,1.5,521.1,1.0532,0.5028,1478.067,17,9,661.99
-ConvNeXt V2 Tiny + Transfer Learning,1172,1.0,1.0,1.0,1.0,1.0,1.0,1.0,27871110,15491334,106.38,874.74,11.42,4.5753,2270.142,25,"S1:10, S2:14",800.25

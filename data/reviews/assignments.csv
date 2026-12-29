@@ -1,0 +1,6 @@
+reviewer_id,assignment_type,value,notes
+member_1,disease_label,Black Spot,Thành viên 1 kiểm duyệt lớp Đốm đen (1045 ảnh)
+member_1,disease_label,Healthy Leaf,Thành viên 1 kiểm duyệt lớp Lá khỏe (988 ảnh)
+member_2,disease_label,Insect Chewing Damage,Thành viên 2 kiểm duyệt lớp Lá bị côn trùng cắn (1160 ảnh)
+member_2,disease_label,Leaf Blight Disease,Thành viên 2 kiểm duyệt lớp Bệnh cháy lá (965 ảnh)
+member_3,disease_label,Red Rust Disease,Thành viên 3 kiểm duyệt lớp Bệnh rỉ sắt đỏ (1079 ảnh)

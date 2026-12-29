@@ -1,0 +1,9 @@
+# Lightweight dependencies for BDLitchi Stage 3.1 Annotation Tool (annotation_app.py)
+# Tested on Python 3.13 (compatible with Python >= 3.10)
+# Does NOT require PyTorch, CUDA, or a GPU.
+
+gradio>=6.0,<7.0
+pandas>=2.0,<4.0
+numpy>=1.26,<3.0
+pillow>=10.0,<14.0
+opencv-python>=4.8,<6.0

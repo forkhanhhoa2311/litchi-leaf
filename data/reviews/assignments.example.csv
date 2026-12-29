@@ -1,0 +1,9 @@
+reviewer_id,assignment_type,value,notes
+member_1,disease_label,Black Spot,Phân công mẫu theo lớp bệnh
+member_1,disease_label,Healthy Leaf,Phân công mẫu theo lớp bệnh
+member_2,disease_label,Insect Chewing Damage,Phân công mẫu theo lớp bệnh
+member_2,disease_label,Leaf Blight Disease,Phân công mẫu theo lớp bệnh
+member_3,disease_label,Red Rust Disease,Phân công mẫu theo lớp bệnh
+# Ví dụ phân công theo phiên chụp hoặc image_id:
+# member_1,session_id,SES_0001,Kiểm tra riêng phiên SES_0001
+# member_2,image_id,BDL_00001,Kiểm tra riêng ảnh BDL_00001

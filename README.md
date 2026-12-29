@@ -1,167 +1,84 @@
-# Phát hiện và phân loại bệnh trên lá cây vải
+# Phát hiện và phân loại bệnh trên lá cây vải (BDLitchi — Stage 3.1)
 
 ## 1. Giới thiệu đề tài
 
-Đề tài nghiên cứu ứng dụng Deep Learning trong phát hiện và phân loại bệnh trên lá cây vải thông qua hình ảnh, hỗ trợ nhận biết tình trạng bệnh và phục vụ chăm sóc cây trồng.
+Đề tài nghiên cứu ứng dụng Deep Learning trong phát hiện và phân loại bệnh trên lá cây vải thông qua hình ảnh, tập trung so sánh hai mô hình:
+- **CNN Baseline** (huấn luyện từ đầu).
+- **ConvNeXt V2 Tiny + Transfer Learning**.
 
-Nghiên cứu tập trung xây dựng, đánh giá và so sánh hai mô hình CNN Baseline và ConvNeXt V2 kết hợp Transfer Learning.
+Ưu tiên hàng đầu hiện tại là làm sạch, kiểm duyệt nhãn, kiểm soát Data Leakage và chuẩn bị dữ liệu chất lượng trước khi chia tập và huấn luyện.
 
-## 2. Mục tiêu nghiên cứu
+## 2. Phạm vi dữ liệu hiện tại (5 lớp `IN_SCOPE`)
 
-- Xây dựng bộ dữ liệu có chất lượng phục vụ huấn luyện.
-- Kiểm soát hiện tượng rò rỉ dữ liệu (Data Leakage).
-- Xây dựng mô hình CNN Baseline từ đầu.
-- Áp dụng Transfer Learning với ConvNeXt V2.
-- So sánh hiệu quả của hai mô hình.
-- Đánh giá khả năng tổng quát hóa trên hình ảnh thực tế.
-- Nghiên cứu khả năng nhận diện và từ chối ảnh không phải lá vải.
-- Xây dựng ứng dụng Web hỗ trợ người dùng tải ảnh và dự đoán bệnh.
+Từ bộ dữ liệu gốc **BDLitchi** (`6.311` ảnh), nhóm đã thu hẹp phạm vi huấn luyện xuống **5 lớp (`5.237` ảnh, `50` phiên chụp)**. Toàn bộ `6.311` bản ghi vẫn được giữ nguyên trong `data/annotations/manifest.csv`.
 
-## 3. Bộ dữ liệu
+| Label ID (5 lớp) | Nhãn gốc | Tên tiếng Việt | Số ảnh | Phạm vi |
+|---|---|---|---:|---|
+| 0 | Black Spot | Đốm đen | 1.045 | `IN_SCOPE` |
+| 1 | Healthy Leaf | Lá khỏe | 988 | `IN_SCOPE` |
+| 2 | Insect Chewing Damage | Lá bị côn trùng cắn | 1.160 | `IN_SCOPE` |
+| 3 | Leaf Blight Disease | Bệnh cháy lá | 965 | `IN_SCOPE` |
+| 4 | Red Rust Disease | Bệnh rỉ sắt đỏ | 1.079 | `IN_SCOPE` |
+| OUT | Yellow Mosaic Virus | Bệnh khảm vàng | 1.074 | `OUT_OF_SCOPE` |
 
-Sử dụng dữ liệu ảnh gốc từ bộ dữ liệu BDLitchi, gồm 6.311 ảnh thuộc 6 lớp.
+## 3. Cài đặt nhanh cho thành viên kiểm duyệt (không cần PyTorch / GPU)
 
-| ID | Lớp | Tên tiếng Việt | Số ảnh |
-|---|---|---|---:|
-| 0 | Black Spot | Đốm đen | 1045 |
-| 1 | Healthy Leaf | Lá khỏe | 988 |
-| 2 | Insect Chewing Damage | Lá bị côn trùng cắn | 1160 |
-| 3 | Leaf Blight Disease | Bệnh cháy lá | 965 |
-| 4 | Red Rust Disease | Bệnh rỉ sắt đỏ | 1079 |
-| 5 | Yellow Mosaic Virus | Bệnh khảm vàng | 1074 |
-| | **Tổng cộng** | | **6311** |
-
-## 4. Mô hình nghiên cứu
-
-### CNN Baseline
-
-- Xây dựng mạng nơ-ron tích chập từ đầu.
-- Trích xuất đặc trưng hình ảnh thông qua các lớp Convolution.
-- Sử dụng làm mô hình cơ sở để so sánh.
-
-### ConvNeXt V2 + Transfer Learning
-
-- Sử dụng kiến trúc ConvNeXt V2 Tiny.
-- Tận dụng trọng số đã được huấn luyện trước.
-- Áp dụng Feature Extraction và Fine-tuning.
-- Điều chỉnh lớp phân loại đầu ra phù hợp với 6 lớp dữ liệu.
-
-## 5. Quy trình nghiên cứu
-
-1. Thu thập dữ liệu.
-2. Phân tích khám phá dữ liệu (EDA).
-3. Kiểm tra và làm sạch dữ liệu.
-4. Phân nhóm ứng viên mẫu lá.
-5. Kiểm duyệt và gán nhãn bán tự động.
-6. Kiểm soát Data Leakage.
-7. Chia tập Train, Validation và Test.
-8. Tiền xử lý và Data Augmentation.
-9. Huấn luyện mô hình.
-10. Đánh giá và so sánh kết quả.
-11. Kiểm thử trên dữ liệu thực tế.
-12. Triển khai ứng dụng Web.
-
-## 6. Kết quả phân tích dữ liệu ban đầu
-
-- Tổng số ảnh: 6.311.
-- Số lớp: 6.
-- Số ảnh lỗi hoặc không đọc được: 0.
-- Số phiên chụp: 59.
-- Số ảnh cần kiểm duyệt chất lượng: 14.
-- Số cặp tương đồng mạnh khác lớp: 319.
-- Số cặp tương đồng mạnh cùng lớp liên phiên: 1.714.
-- Số cặp ưu tiên kiểm duyệt: 499.
-
-Các cặp tương đồng được xem là ứng viên cần kiểm tra, chưa phải kết luận về ảnh trùng lặp hoặc sai nhãn.
-
-## 7. Công cụ và công nghệ
-
-| Công nghệ | Mục đích |
-|---|---|
-| Python | Ngôn ngữ lập trình |
-| PyTorch | Xây dựng và huấn luyện mô hình |
-| timm | Sử dụng ConvNeXt V2 |
-| OpenCV | Xử lý hình ảnh |
-| Pillow | Đọc và biến đổi ảnh |
-| Pandas | Quản lý dữ liệu và nhãn |
-| NumPy | Tính toán dữ liệu |
-| Matplotlib | Trực quan hóa |
-| ImageHash | Phân tích tương đồng ảnh |
-| Gradio | Xây dựng giao diện kiểm duyệt |
-| CUDA | Tăng tốc tính toán bằng GPU |
-| Git/GitHub | Quản lý mã nguồn |
-
-## 8. Môi trường thực nghiệm
-
-- Hệ điều hành: Windows.
-- IDE: Antigravity.
-- Python: 3.13.
-- GPU: NVIDIA Quadro RTX 3000 (6GB VRAM).
-- Framework: PyTorch hỗ trợ CUDA.
-
-## 9. Hướng dẫn sử dụng
-
-### Cài đặt môi trường
+Yêu cầu: Python `>= 3.10`. Xem hướng dẫn chi tiết tại **[docs/ANNOTATION_GUIDE.md](docs/ANNOTATION_GUIDE.md)**.
 
 ```powershell
+git clone <URL_REPOSITORY>
+cd litchi-leaf
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-pip install -r requirements-lock.txt
+pip install -r requirements-annotation.txt
 ```
 
-### Phân tích dữ liệu
+> **Lưu ý dữ liệu ảnh**: Thư mục `data/raw/` không được đẩy lên GitHub (bị chặn bởi `.gitignore`). Hãy tải bộ ảnh gốc BDLitchi được chia sẻ riêng và đặt vào `data/raw/`.
+
+## 4. Chạy công cụ kiểm duyệt theo nhóm
+
+Mỗi thành viên sử dụng một `reviewer_id` riêng. Kết quả được lưu độc lập tại `data/reviews/<reviewer_id>/` và **không ghi đè** `manifest.csv` gốc hoặc kết quả của thành viên khác.
 
 ```powershell
-python scripts/eda.py
+# Thay member_1 bằng ID của bạn (member_1, member_2, member_3)
+python annotation_app.py --reviewer member_1
 ```
 
-### Làm sạch dữ liệu
+Truy cập: **http://127.0.0.1:7861**
+
+Phân công mẫu nằm tại `data/reviews/assignments.example.csv` (hỗ trợ theo `disease_label`, `session_id`, hoặc `image_id`).
+
+### Tổng hợp kết quả & phát hiện xung đột
 
 ```powershell
-python scripts/clean_data.py
+python scripts/merge_reviews.py
 ```
 
-### Chuẩn bị dữ liệu kiểm duyệt
+Báo cáo tổng hợp và danh sách xung đột được xuất tại `results/annotation/merged/` (`merge_summary.md`, `conflicts_report.csv`). Các trường xung đột **không bị tự động ghi đè**.
 
-```powershell
-python scripts/prepare_annotation.py
-```
-
-### Khởi chạy công cụ kiểm duyệt
-
-```powershell
-python annotation_app.py
-```
-
-Truy cập: http://127.0.0.1:7861
-
-### Chạy kiểm thử
+## 5. Kiểm thử
 
 ```powershell
 python -m unittest discover -s tests -v
 ```
 
-## 10. Tiến độ thực hiện
+## 6. Môi trường huấn luyện (dành cho giai đoạn sau)
 
-- [x] Thu thập dữ liệu.
-- [x] Thiết lập môi trường GPU.
-- [x] Phân tích EDA.
-- [x] Làm sạch sơ bộ.
-- [x] Phân nhóm ứng viên mẫu lá.
-- [x] Kiểm toán tương đồng liên phiên.
-- [x] Xây dựng công cụ kiểm duyệt.
-- [ ] Hoàn thiện chức năng gán nhãn.
-- [ ] Kiểm duyệt và hoàn thiện dữ liệu.
-- [ ] Chia tập dữ liệu.
-- [ ] Tiền xử lý và Augmentation.
-- [ ] Huấn luyện CNN Baseline.
-- [ ] Huấn luyện ConvNeXt V2.
-- [ ] Đánh giá và so sánh mô hình.
-- [ ] Kiểm thử trên dữ liệu thực tế.
-- [ ] Triển khai ứng dụng Web.
+Nếu thực hiện huấn luyện GPU, cài đặt bộ thư viện đầy đủ từ `requirements-lock.txt` (môi trường tham chiếu: Windows, Python `3.13`, PyTorch CUDA, GPU NVIDIA Quadro RTX 3000 6GB VRAM).
 
-## 11. Lưu ý
+## 7. Tiến độ hiện tại
 
-Dự án đang trong quá trình nghiên cứu và phát triển. Dữ liệu nguồn, môi trường ảo, thông tin bảo mật và trọng số mô hình không được lưu trực tiếp trong repository.
+- [x] Thu thập dữ liệu BDLitchi (`6.311` ảnh).
+- [x] EDA, làm sạch sơ bộ và phân nhóm ứng viên mẫu lá.
+- [x] Kiểm toán tương đồng liên phiên (`499` cặp ưu tiên `IN_SCOPE`).
+- [x] Thu hẹp phạm vi nghiên cứu từ 6 lớp xuống 5 lớp (`5.237` ảnh `IN_SCOPE`).
+- [x] Hoàn thiện công cụ kiểm duyệt 5 tab (`annotation_app.py`) hỗ trợ đa thành viên (`data/reviews/`).
+- [x] Script tổng hợp và phát hiện xung đột (`scripts/merge_reviews.py`).
+- [ ] Kiểm duyệt dữ liệu bởi 3 thành viên.
+- [ ] Chia tập Train/Validation/Test theo nhóm và kiểm tra Data Leakage.
+- [ ] Huấn luyện và so sánh CNN Baseline vs ConvNeXt V2 + Transfer Learning.
+- [ ] Kiểm thử trên ảnh thực tế (`external_test`) và triển khai ứng dụng Web.
 
-Các kết quả đánh giá mô hình sẽ được cập nhật sau khi hoàn thành quá trình kiểm duyệt dữ liệu, chia tập và huấn luyện.
+## 8. Bảo mật & `.gitignore`
+
+Repository không lưu trữ `data/raw/`, `data/source/`, `data/processed/`, `data/external_test/`, `checkpoints/`, `.venv/`, `.env`, API key, `results/annotation/backups/` và `results/annotation/annotation_history.jsonl`.

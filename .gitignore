@@ -70,3 +70,6 @@ Thumbs.db
 
 # Local annotation backups
 results/annotation/backups/
+
+*.bak*
+*_backup.csv
